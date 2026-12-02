@@ -1,0 +1,45 @@
+{
+  "common_sample_n": 8,
+  "data_kind": "synthetic",
+  "input_sha256": "ba26b4702f38af48a82b4c53a4f7b38cbb1df7e9346ae7e810a88288beca7f77",
+  "models": [
+    {
+      "id": "constant",
+      "label": "constant",
+      "metrics": {
+        "accuracy": 0.5,
+        "common_sample_accuracy": 0.5,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "macro_f1": 0.3333333333333333,
+        "mean_latency_ms": 0.55,
+        "median_latency_ms": 0.55,
+        "output_tokens": 0
+      },
+      "n": 8
+    },
+    {
+      "id": "keyword",
+      "label": "keyword",
+      "metrics": {
+        "accuracy": 0.875,
+        "common_sample_accuracy": 0.875,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "macro_f1": 0.873015873015873,
+        "mean_latency_ms": 0.55,
+        "median_latency_ms": 0.55,
+        "output_tokens": 0
+      },
+      "n": 8
+    }
+  ],
+  "notes": [
+    "Exact case-sensitive label matching; no implicit normalization.",
+    "Compare common_sample_accuracy when model coverage differs; full-set metrics use different denominators.",
+    "Latency and token use are supplied observations, not verified provider measurements.",
+    "Cost is an estimate at explicitly supplied USD per-million-token prices; no API calls occur."
+  ],
+  "sample_coverage_equal": true,
+  "schema_version": 1
+}

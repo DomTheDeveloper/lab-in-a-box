@@ -1,0 +1,1306 @@
+{
+  "created_at": "2026-12-02T10:02:58.474512+00:00",
+  "data_kind": "synthetic",
+  "dataset": {
+    "documents": [
+      {
+        "id": "D01",
+        "text": "Library books have a fourteen day loan. Renew a library book using the lending portal. ",
+        "title": "Library borrowing"
+      },
+      {
+        "id": "D02",
+        "text": "Library opening hours begin at eight thirty. Quiet study rooms can be reserved. ",
+        "title": "Library access"
+      },
+      {
+        "id": "D03",
+        "text": "Makerspace access requires safety orientation training. Reserve a supervised tool session. General campus information. General campus information. ",
+        "title": "Makerspace entry"
+      },
+      {
+        "id": "D04",
+        "text": "Makerspace equipment includes a laser cutter and printer. Training occurs before equipment access. General campus information. ",
+        "title": "Makerspace equipment"
+      },
+      {
+        "id": "D05",
+        "text": "Peer tutoring is free. Reserve a tutoring appointment in the learning portal. General campus information. ",
+        "title": "Tutoring booking"
+      },
+      {
+        "id": "D06",
+        "text": "Writing tutors offer free feedback on project abstracts and posters. Book an appointment. General campus information. ",
+        "title": "Writing support"
+      },
+      {
+        "id": "D07",
+        "text": "Campus shuttle service departs every twenty minutes. The shuttle stop is near the library. ",
+        "title": "Shuttle timetable"
+      },
+      {
+        "id": "D08",
+        "text": "Visitors can park cars in the south lot. Bus connections require a separate transit ticket. ",
+        "title": "Bus parking"
+      },
+      {
+        "id": "D09",
+        "text": "Keep consent records separate from research data. Store participant identifiers in a restricted folder. General campus information. General campus information. General campus information. ",
+        "title": "Research data"
+      },
+      {
+        "id": "D10",
+        "text": "Share synthetic data and reproducible code. Remove participant identifiers before a public release review. ",
+        "title": "Public research artifacts"
+      },
+      {
+        "id": "D11",
+        "text": "Record experiment configuration, random seed, data hash and code version for reproducibility. ",
+        "title": "Experiment logs"
+      },
+      {
+        "id": "D12",
+        "text": "Record compute minutes and API token costs. Ask for budget approval before paid compute work. ",
+        "title": "Compute accounting"
+      },
+      {
+        "id": "D13",
+        "text": "A research poster explains the question, methods, results and limitations. Cite data and software. General campus information. ",
+        "title": "Poster showcase"
+      },
+      {
+        "id": "D14",
+        "text": "The robotics club meets in room two ten. The chess club meets in the study lounge. General campus information. ",
+        "title": "Club calendar"
+      }
+    ],
+    "queries": [
+      {
+        "id": "SYN-RET-001",
+        "query": "restricted participant identifiers and consent",
+        "relevant_ids": [
+          "D09"
+        ]
+      },
+      {
+        "id": "SYN-RET-002",
+        "query": "shuttle departures near library",
+        "relevant_ids": [
+          "D07"
+        ]
+      },
+      {
+        "id": "SYN-RET-003",
+        "query": "poster question methods limitations",
+        "relevant_ids": [
+          "D13"
+        ]
+      },
+      {
+        "id": "SYN-RET-004",
+        "query": "makerspace safety training before equipment access",
+        "relevant_ids": [
+          "D03",
+          "D04"
+        ]
+      },
+      {
+        "id": "SYN-RET-005",
+        "query": "writing feedback on a poster abstract",
+        "relevant_ids": [
+          "D06"
+        ]
+      },
+      {
+        "id": "SYN-RET-006",
+        "query": "robotics meeting room",
+        "relevant_ids": [
+          "D14"
+        ]
+      },
+      {
+        "id": "SYN-RET-007",
+        "query": "reserve quiet study rooms",
+        "relevant_ids": [
+          "D02"
+        ]
+      },
+      {
+        "id": "SYN-RET-008",
+        "query": "where visitors park cars",
+        "relevant_ids": [
+          "D08"
+        ]
+      },
+      {
+        "id": "SYN-RET-009",
+        "query": "budget approval API compute costs",
+        "relevant_ids": [
+          "D12"
+        ]
+      },
+      {
+        "id": "SYN-RET-010",
+        "query": "free tutoring appointment",
+        "relevant_ids": [
+          "D05",
+          "D06"
+        ]
+      },
+      {
+        "id": "SYN-RET-011",
+        "query": "protect participants when sharing research artifacts",
+        "relevant_ids": [
+          "D09",
+          "D10"
+        ]
+      },
+      {
+        "id": "SYN-RET-012",
+        "query": "renew borrowed library books",
+        "relevant_ids": [
+          "D01"
+        ]
+      },
+      {
+        "id": "SYN-RET-013",
+        "query": "experiment seed data hash version",
+        "relevant_ids": [
+          "D11"
+        ]
+      },
+      {
+        "id": "SYN-RET-014",
+        "query": "public synthetic reproducible code release",
+        "relevant_ids": [
+          "D10"
+        ]
+      }
+    ]
+  },
+  "dataset_digest": "92ec82ead14ad57b6d0e16d9b68a3f4595c9a24800f68218de53655bf8839c3f",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "linux",
+    "python": "3.12.16"
+  },
+  "limitations": [
+    "Relevance labels and documents are hand-authored synthetic fixtures.",
+    "The small lexical corpus cannot establish performance on semantic or real university search.",
+    "Parameters are fixed in advance; no test-query tuning or pretrained embeddings are used."
+  ],
+  "method": "Whitespace-independent tokenization, unique-token overlap, and BM25 (k1=1.5, b=0.75).",
+  "models": [
+    {
+      "id": "overlap",
+      "label": "Token-overlap baseline",
+      "metrics": {
+        "api_cost_usd": 0.0,
+        "document_count": 14,
+        "external_api_calls": 0,
+        "mrr": 1.0,
+        "query_count": 14,
+        "recall_at_3": 1.0,
+        "top1_accuracy": 1
+      },
+      "predictions": [
+        {
+          "gold_document_ids": [
+            "D09"
+          ],
+          "query_id": "SYN-RET-001",
+          "retrieved_document_ids": [
+            "D09",
+            "D10",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            4.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D07"
+          ],
+          "query_id": "SYN-RET-002",
+          "retrieved_document_ids": [
+            "D07",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            3.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D13"
+          ],
+          "query_id": "SYN-RET-003",
+          "retrieved_document_ids": [
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            4.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D03",
+            "D04"
+          ],
+          "query_id": "SYN-RET-004",
+          "retrieved_document_ids": [
+            "D04",
+            "D03",
+            "D02",
+            "D10",
+            "D12",
+            "D01",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D11",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            5.0,
+            4.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D06"
+          ],
+          "query_id": "SYN-RET-005",
+          "retrieved_document_ids": [
+            "D06",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            2.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D14"
+          ],
+          "query_id": "SYN-RET-006",
+          "retrieved_document_ids": [
+            "D14",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13"
+          ],
+          "scores": [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D02"
+          ],
+          "query_id": "SYN-RET-007",
+          "retrieved_document_ids": [
+            "D02",
+            "D03",
+            "D05",
+            "D14",
+            "D01",
+            "D04",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13"
+          ],
+          "scores": [
+            3.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D08"
+          ],
+          "query_id": "SYN-RET-008",
+          "retrieved_document_ids": [
+            "D08",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            3.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D12"
+          ],
+          "query_id": "SYN-RET-009",
+          "retrieved_document_ids": [
+            "D12",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D05",
+            "D06"
+          ],
+          "query_id": "SYN-RET-010",
+          "retrieved_document_ids": [
+            "D05",
+            "D06",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            3.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D09",
+            "D10"
+          ],
+          "query_id": "SYN-RET-011",
+          "retrieved_document_ids": [
+            "D10",
+            "D09",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            2.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D01"
+          ],
+          "query_id": "SYN-RET-012",
+          "retrieved_document_ids": [
+            "D01",
+            "D02",
+            "D07",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            3.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D11"
+          ],
+          "query_id": "SYN-RET-013",
+          "retrieved_document_ids": [
+            "D11",
+            "D09",
+            "D10",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            5.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D10"
+          ],
+          "query_id": "SYN-RET-014",
+          "retrieved_document_ids": [
+            "D10",
+            "D11",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            5.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bm25",
+      "label": "BM25 baseline",
+      "metrics": {
+        "api_cost_usd": 0.0,
+        "document_count": 14,
+        "external_api_calls": 0,
+        "mrr": 1.0,
+        "query_count": 14,
+        "recall_at_3": 1.0,
+        "top1_accuracy": 1
+      },
+      "predictions": [
+        {
+          "gold_document_ids": [
+            "D09"
+          ],
+          "query_id": "SYN-RET-001",
+          "retrieved_document_ids": [
+            "D09",
+            "D10",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            6.74989559,
+            3.5758198,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D07"
+          ],
+          "query_id": "SYN-RET-002",
+          "retrieved_document_ids": [
+            "D07",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            7.95553752,
+            2.46379126,
+            2.218895,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D13"
+          ],
+          "query_id": "SYN-RET-003",
+          "retrieved_document_ids": [
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            10.17727022,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D03",
+            "D04"
+          ],
+          "query_id": "SYN-RET-004",
+          "retrieved_document_ids": [
+            "D04",
+            "D03",
+            "D02",
+            "D10",
+            "D12",
+            "D01",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D11",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            10.8271531,
+            7.48024823,
+            1.59619539,
+            1.45216057,
+            1.45216057,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D06"
+          ],
+          "query_id": "SYN-RET-005",
+          "retrieved_document_ids": [
+            "D06",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            5.58199417,
+            3.28435615,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D14"
+          ],
+          "query_id": "SYN-RET-006",
+          "retrieved_document_ids": [
+            "D14",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13"
+          ],
+          "scores": [
+            4.46109186,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D02"
+          ],
+          "query_id": "SYN-RET-007",
+          "retrieved_document_ids": [
+            "D02",
+            "D05",
+            "D14",
+            "D03",
+            "D01",
+            "D04",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13"
+          ],
+          "scores": [
+            7.01631224,
+            1.90235067,
+            1.7357021,
+            1.63992875,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D08"
+          ],
+          "query_id": "SYN-RET-008",
+          "retrieved_document_ids": [
+            "D08",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            7.3341166,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D12"
+          ],
+          "query_id": "SYN-RET-009",
+          "retrieved_document_ids": [
+            "D12",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            13.02360893,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D05",
+            "D06"
+          ],
+          "query_id": "SYN-RET-010",
+          "retrieved_document_ids": [
+            "D05",
+            "D06",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            7.77042268,
+            3.5758198,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D09",
+            "D10"
+          ],
+          "query_id": "SYN-RET-011",
+          "retrieved_document_ids": [
+            "D10",
+            "D09",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D11",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            3.7497986,
+            1.80427128,
+            1.45216057,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D01"
+          ],
+          "query_id": "SYN-RET-012",
+          "retrieved_document_ids": [
+            "D01",
+            "D02",
+            "D07",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D08",
+            "D09",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            7.20157403,
+            2.218895,
+            1.54511065,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D11"
+          ],
+          "query_id": "SYN-RET-013",
+          "retrieved_document_ids": [
+            "D11",
+            "D09",
+            "D10",
+            "D13",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D12",
+            "D14"
+          ],
+          "scores": [
+            12.40792684,
+            1.49269059,
+            1.20138609,
+            1.20138609,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "gold_document_ids": [
+            "D10"
+          ],
+          "query_id": "SYN-RET-014",
+          "retrieved_document_ids": [
+            "D10",
+            "D11",
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08",
+            "D09",
+            "D12",
+            "D13",
+            "D14"
+          ],
+          "scores": [
+            11.96518013,
+            1.96524654,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "pod_id": "retrieval",
+  "question": "How does BM25 compare with token overlap on a small, fully inspectable corpus?",
+  "result_sha256": "77712c2c20d5b52e3f7d981355df06c04763edfaced53c52b689f13264ae8fb0",
+  "run_id": "f7a862c5a8c0ca7b3f3e",
+  "runtime_ms": 0.865646,
+  "sample_size": 14,
+  "schema_version": 1,
+  "seed": 42,
+  "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+  "title": "Evidence retrieval",
+  "version": "1.0.0"
+}

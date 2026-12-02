@@ -1,0 +1,17 @@
+name: Reproducibility or software defect
+description: Report an issue using only a synthetic example
+title: "[Bug] "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and expected behavior
+      description: Include command, Python version, platform, seed and a small synthetic input. Do not include private data or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true

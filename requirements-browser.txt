@@ -1,0 +1,2 @@
+# Optional development/CI dependency; the toolkit runtime has no dependencies.
+playwright==1.62.0

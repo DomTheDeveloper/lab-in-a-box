@@ -1,0 +1,17 @@
+sample_id,model,expected,predicted,latency_ms,input_tokens,output_tokens,data_kind
+X00,constant,support,support,0.2,0,0,synthetic
+X01,constant,social,support,0.30000000000000004,0,0,synthetic
+X02,constant,support,support,0.4,0,0,synthetic
+X03,constant,social,support,0.5,0,0,synthetic
+X04,constant,social,support,0.6000000000000001,0,0,synthetic
+X05,constant,support,support,0.7,0,0,synthetic
+X06,constant,support,support,0.8,0,0,synthetic
+X07,constant,social,support,0.8999999999999999,0,0,synthetic
+X00,keyword,support,support,0.2,0,0,synthetic
+X01,keyword,social,social,0.30000000000000004,0,0,synthetic
+X02,keyword,support,support,0.4,0,0,synthetic
+X03,keyword,social,social,0.5,0,0,synthetic
+X04,keyword,social,social,0.6000000000000001,0,0,synthetic
+X05,keyword,support,support,0.7,0,0,synthetic
+X06,keyword,support,social,0.8,0,0,synthetic
+X07,keyword,social,social,0.8999999999999999,0,0,synthetic

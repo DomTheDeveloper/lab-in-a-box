@@ -1,0 +1,442 @@
+{
+  "simulation_parameters": {
+    "baseline_seconds_center": 96,
+    "baseline_success_probability": 0.75,
+    "guided_seconds_center": 78,
+    "guided_success_probability": 0.88
+  },
+  "trials": [
+    {
+      "completed": true,
+      "completion_seconds": 115.87,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-001",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 85.3,
+      "condition": "guided",
+      "errors": 0,
+      "order": 1,
+      "participant_id": "SYN-HCI-001",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 77.5,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 1,
+      "participant_id": "SYN-HCI-002",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 59.45,
+      "condition": "guided",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-002",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 92.83,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-003",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 88.41,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-003",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 105.31,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-004",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 82.39,
+      "condition": "guided",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-004",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 89.7,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-005",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 53.53,
+      "condition": "guided",
+      "errors": 0,
+      "order": 1,
+      "participant_id": "SYN-HCI-005",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 113.93,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-006",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 58.48,
+      "condition": "guided",
+      "errors": 0,
+      "order": 2,
+      "participant_id": "SYN-HCI-006",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 82.63,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-007",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 81.69,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-007",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 86.79,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-008",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 94.88,
+      "condition": "guided",
+      "errors": 0,
+      "order": 2,
+      "participant_id": "SYN-HCI-008",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 80.36,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-009",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 91.9,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-009",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 124.91,
+      "condition": "baseline",
+      "errors": 0,
+      "order": 1,
+      "participant_id": "SYN-HCI-010",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 99.18,
+      "condition": "guided",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-010",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 114.08,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-011",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 61.64,
+      "condition": "guided",
+      "errors": 0,
+      "order": 1,
+      "participant_id": "SYN-HCI-011",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 97.7,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-012",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 75.39,
+      "condition": "guided",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-012",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 102.76,
+      "condition": "baseline",
+      "errors": 6,
+      "order": 2,
+      "participant_id": "SYN-HCI-013",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 82.16,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-013",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 111.3,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-014",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 44.16,
+      "condition": "guided",
+      "errors": 4,
+      "order": 2,
+      "participant_id": "SYN-HCI-014",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 120.03,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-015",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 92.01,
+      "condition": "guided",
+      "errors": 0,
+      "order": 1,
+      "participant_id": "SYN-HCI-015",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 120.63,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-016",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 115.22,
+      "condition": "guided",
+      "errors": 0,
+      "order": 2,
+      "participant_id": "SYN-HCI-016",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 112.11,
+      "condition": "baseline",
+      "errors": 4,
+      "order": 2,
+      "participant_id": "SYN-HCI-017",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 75.08,
+      "condition": "guided",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-017",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 85.7,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-018",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 65.09,
+      "condition": "guided",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-018",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 104.28,
+      "condition": "baseline",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-019",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 61.21,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-019",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 138.1,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-020",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 97.17,
+      "condition": "guided",
+      "errors": 0,
+      "order": 2,
+      "participant_id": "SYN-HCI-020",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 83.68,
+      "condition": "baseline",
+      "errors": 2,
+      "order": 2,
+      "participant_id": "SYN-HCI-021",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 71.16,
+      "condition": "guided",
+      "errors": 1,
+      "order": 1,
+      "participant_id": "SYN-HCI-021",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 116.02,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 1,
+      "participant_id": "SYN-HCI-022",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 77.12,
+      "condition": "guided",
+      "errors": 0,
+      "order": 2,
+      "participant_id": "SYN-HCI-022",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 81.6,
+      "condition": "baseline",
+      "errors": 3,
+      "order": 2,
+      "participant_id": "SYN-HCI-023",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 68.53,
+      "condition": "guided",
+      "errors": 2,
+      "order": 1,
+      "participant_id": "SYN-HCI-023",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": false,
+      "completion_seconds": 111.68,
+      "condition": "baseline",
+      "errors": 5,
+      "order": 1,
+      "participant_id": "SYN-HCI-024",
+      "task_id": "synthetic-artifact-submission"
+    },
+    {
+      "completed": true,
+      "completion_seconds": 94.18,
+      "condition": "guided",
+      "errors": 1,
+      "order": 2,
+      "participant_id": "SYN-HCI-024",
+      "task_id": "synthetic-artifact-submission"
+    }
+  ]
+}

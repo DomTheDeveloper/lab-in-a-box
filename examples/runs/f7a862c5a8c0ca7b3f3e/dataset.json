@@ -1,0 +1,177 @@
+{
+  "documents": [
+    {
+      "id": "D01",
+      "text": "Library books have a fourteen day loan. Renew a library book using the lending portal. ",
+      "title": "Library borrowing"
+    },
+    {
+      "id": "D02",
+      "text": "Library opening hours begin at eight thirty. Quiet study rooms can be reserved. ",
+      "title": "Library access"
+    },
+    {
+      "id": "D03",
+      "text": "Makerspace access requires safety orientation training. Reserve a supervised tool session. General campus information. General campus information. ",
+      "title": "Makerspace entry"
+    },
+    {
+      "id": "D04",
+      "text": "Makerspace equipment includes a laser cutter and printer. Training occurs before equipment access. General campus information. ",
+      "title": "Makerspace equipment"
+    },
+    {
+      "id": "D05",
+      "text": "Peer tutoring is free. Reserve a tutoring appointment in the learning portal. General campus information. ",
+      "title": "Tutoring booking"
+    },
+    {
+      "id": "D06",
+      "text": "Writing tutors offer free feedback on project abstracts and posters. Book an appointment. General campus information. ",
+      "title": "Writing support"
+    },
+    {
+      "id": "D07",
+      "text": "Campus shuttle service departs every twenty minutes. The shuttle stop is near the library. ",
+      "title": "Shuttle timetable"
+    },
+    {
+      "id": "D08",
+      "text": "Visitors can park cars in the south lot. Bus connections require a separate transit ticket. ",
+      "title": "Bus parking"
+    },
+    {
+      "id": "D09",
+      "text": "Keep consent records separate from research data. Store participant identifiers in a restricted folder. General campus information. General campus information. General campus information. ",
+      "title": "Research data"
+    },
+    {
+      "id": "D10",
+      "text": "Share synthetic data and reproducible code. Remove participant identifiers before a public release review. ",
+      "title": "Public research artifacts"
+    },
+    {
+      "id": "D11",
+      "text": "Record experiment configuration, random seed, data hash and code version for reproducibility. ",
+      "title": "Experiment logs"
+    },
+    {
+      "id": "D12",
+      "text": "Record compute minutes and API token costs. Ask for budget approval before paid compute work. ",
+      "title": "Compute accounting"
+    },
+    {
+      "id": "D13",
+      "text": "A research poster explains the question, methods, results and limitations. Cite data and software. General campus information. ",
+      "title": "Poster showcase"
+    },
+    {
+      "id": "D14",
+      "text": "The robotics club meets in room two ten. The chess club meets in the study lounge. General campus information. ",
+      "title": "Club calendar"
+    }
+  ],
+  "queries": [
+    {
+      "id": "SYN-RET-001",
+      "query": "restricted participant identifiers and consent",
+      "relevant_ids": [
+        "D09"
+      ]
+    },
+    {
+      "id": "SYN-RET-002",
+      "query": "shuttle departures near library",
+      "relevant_ids": [
+        "D07"
+      ]
+    },
+    {
+      "id": "SYN-RET-003",
+      "query": "poster question methods limitations",
+      "relevant_ids": [
+        "D13"
+      ]
+    },
+    {
+      "id": "SYN-RET-004",
+      "query": "makerspace safety training before equipment access",
+      "relevant_ids": [
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "id": "SYN-RET-005",
+      "query": "writing feedback on a poster abstract",
+      "relevant_ids": [
+        "D06"
+      ]
+    },
+    {
+      "id": "SYN-RET-006",
+      "query": "robotics meeting room",
+      "relevant_ids": [
+        "D14"
+      ]
+    },
+    {
+      "id": "SYN-RET-007",
+      "query": "reserve quiet study rooms",
+      "relevant_ids": [
+        "D02"
+      ]
+    },
+    {
+      "id": "SYN-RET-008",
+      "query": "where visitors park cars",
+      "relevant_ids": [
+        "D08"
+      ]
+    },
+    {
+      "id": "SYN-RET-009",
+      "query": "budget approval API compute costs",
+      "relevant_ids": [
+        "D12"
+      ]
+    },
+    {
+      "id": "SYN-RET-010",
+      "query": "free tutoring appointment",
+      "relevant_ids": [
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "id": "SYN-RET-011",
+      "query": "protect participants when sharing research artifacts",
+      "relevant_ids": [
+        "D09",
+        "D10"
+      ]
+    },
+    {
+      "id": "SYN-RET-012",
+      "query": "renew borrowed library books",
+      "relevant_ids": [
+        "D01"
+      ]
+    },
+    {
+      "id": "SYN-RET-013",
+      "query": "experiment seed data hash version",
+      "relevant_ids": [
+        "D11"
+      ]
+    },
+    {
+      "id": "SYN-RET-014",
+      "query": "public synthetic reproducible code release",
+      "relevant_ids": [
+        "D10"
+      ]
+    }
+  ]
+}

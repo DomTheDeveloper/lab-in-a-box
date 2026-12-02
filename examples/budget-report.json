@@ -1,0 +1,55 @@
+{
+  "award_ceiling_usd": 5000.0,
+  "categories": [
+    {
+      "approved_unpaid_usd": 0.0,
+      "category": "student_labor",
+      "paid_usd": 0.0,
+      "pending_usd": 0.0,
+      "planned_usd": 3000.0
+    },
+    {
+      "approved_unpaid_usd": 0.0,
+      "category": "compute",
+      "paid_usd": 0.0,
+      "pending_usd": 0.0,
+      "planned_usd": 900.0
+    },
+    {
+      "approved_unpaid_usd": 0.0,
+      "category": "accessibility",
+      "paid_usd": 0.0,
+      "pending_usd": 0.0,
+      "planned_usd": 500.0
+    },
+    {
+      "approved_unpaid_usd": 0.0,
+      "category": "participant_incentives",
+      "paid_usd": 0.0,
+      "pending_usd": 0.0,
+      "planned_usd": 300.0
+    },
+    {
+      "approved_unpaid_usd": 0.0,
+      "category": "dissemination",
+      "paid_usd": 0.0,
+      "pending_usd": 0.0,
+      "planned_usd": 300.0
+    }
+  ],
+  "currency": "USD",
+  "data_kind": "planning",
+  "ledger_rows": 0,
+  "notes": [
+    "New planning scenario, not the original proposal's line-item budget.",
+    "The ledger is user-maintained; zero recorded spending does not establish the current grant balance.",
+    "Every expense requires CRI pre-approval; this program cannot approve or pay expenses.",
+    "Historical AY26 award conditions must be reconfirmed for a later funding period."
+  ],
+  "planned_usd": 5000.0,
+  "recorded_approved_unpaid_usd": 0.0,
+  "recorded_paid_usd": 0.0,
+  "recorded_pending_usd": 0.0,
+  "schema_version": 1,
+  "unallocated_plan_usd": 0.0
+}

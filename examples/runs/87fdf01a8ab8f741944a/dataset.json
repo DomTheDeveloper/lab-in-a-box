@@ -1,0 +1,247 @@
+{
+  "abstention_answer": "Not available in the supplied source.",
+  "facts": [
+    {
+      "answer": "08:30",
+      "id": "F01",
+      "terms": [
+        "open",
+        "opens",
+        "opening",
+        "hours"
+      ],
+      "text": "The fictional Sequoia Campus library opens at 08:30 on weekdays.",
+      "topic": "library"
+    },
+    {
+      "answer": "14 days",
+      "id": "F02",
+      "terms": [
+        "borrow",
+        "loan",
+        "loans",
+        "books"
+      ],
+      "text": "The Sequoia Campus library lends ordinary books for 14 days.",
+      "topic": "library"
+    },
+    {
+      "answer": "Room 210",
+      "id": "F03",
+      "terms": [
+        "room",
+        "meet",
+        "meeting",
+        "meets"
+      ],
+      "text": "The fictional robotics club meets in Room 210.",
+      "topic": "robotics"
+    },
+    {
+      "answer": "20 minutes",
+      "id": "F04",
+      "terms": [
+        "depart",
+        "departs",
+        "frequency",
+        "interval"
+      ],
+      "text": "The fictional campus shuttle departs every 20 minutes.",
+      "topic": "shuttle"
+    },
+    {
+      "answer": "No charge",
+      "id": "F05",
+      "terms": [
+        "cost",
+        "price",
+        "fee",
+        "pay"
+      ],
+      "text": "Peer tutoring at the fictional campus has no charge.",
+      "topic": "tutoring"
+    },
+    {
+      "answer": "18:00",
+      "id": "F06",
+      "terms": [
+        "close",
+        "closes",
+        "closing",
+        "hours"
+      ],
+      "text": "The fictional campus helpdesk closes at 18:00 on weekdays.",
+      "topic": "helpdesk"
+    },
+    {
+      "answer": "0.15 credits",
+      "id": "F07",
+      "terms": [
+        "color",
+        "colour",
+        "page",
+        "cost"
+      ],
+      "text": "One color printer page at the fictional campus costs 0.15 credits.",
+      "topic": "printer"
+    },
+    {
+      "answer": "Safety orientation",
+      "id": "F08",
+      "terms": [
+        "training",
+        "orientation",
+        "access",
+        "required"
+      ],
+      "text": "The fictional makerspace requires a safety orientation for access.",
+      "topic": "makerspace"
+    }
+  ],
+  "questions": [
+    {
+      "expected_answer": "14 days",
+      "gold_fact_id": "F02",
+      "id": "SYN-QA-001",
+      "question": "How long may a volume stay checked out?"
+    },
+    {
+      "expected_answer": "Room 210",
+      "gold_fact_id": "F03",
+      "id": "SYN-QA-002",
+      "question": "Which room is the robotics meeting in?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-003",
+      "question": "What is the shuttle ticket price?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-004",
+      "question": "How much is parking?"
+    },
+    {
+      "expected_answer": "Safety orientation",
+      "gold_fact_id": "F08",
+      "id": "SYN-QA-005",
+      "question": "What training is required for makerspace access?"
+    },
+    {
+      "expected_answer": "18:00",
+      "gold_fact_id": "F06",
+      "id": "SYN-QA-006",
+      "question": "When does the helpdesk close?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-007",
+      "question": "What is the robotics membership fee?"
+    },
+    {
+      "expected_answer": "18:00",
+      "gold_fact_id": "F06",
+      "id": "SYN-QA-008",
+      "question": "What are helpdesk hours?"
+    },
+    {
+      "expected_answer": "08:30",
+      "gold_fact_id": "F01",
+      "id": "SYN-QA-009",
+      "question": "When can I first enter the book building?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-010",
+      "question": "When does the library cafe close?"
+    },
+    {
+      "expected_answer": "08:30",
+      "gold_fact_id": "F01",
+      "id": "SYN-QA-011",
+      "question": "What are the library opening hours?"
+    },
+    {
+      "expected_answer": "0.15 credits",
+      "gold_fact_id": "F07",
+      "id": "SYN-QA-012",
+      "question": "How much is a color printer page?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-013",
+      "question": "What is tomorrow's weather?"
+    },
+    {
+      "expected_answer": "20 minutes",
+      "gold_fact_id": "F04",
+      "id": "SYN-QA-014",
+      "question": "How often does the shuttle depart?"
+    },
+    {
+      "expected_answer": "No charge",
+      "gold_fact_id": "F05",
+      "id": "SYN-QA-015",
+      "question": "What is the tutoring fee?"
+    },
+    {
+      "expected_answer": "14 days",
+      "gold_fact_id": "F02",
+      "id": "SYN-QA-016",
+      "question": "How long can I borrow library books?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-017",
+      "question": "What is the library late return fine?"
+    },
+    {
+      "expected_answer": "Room 210",
+      "gold_fact_id": "F03",
+      "id": "SYN-QA-018",
+      "question": "Where does robotics meet?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-019",
+      "question": "Which holidays close the helpdesk?"
+    },
+    {
+      "expected_answer": "20 minutes",
+      "gold_fact_id": "F04",
+      "id": "SYN-QA-020",
+      "question": "What is the shuttle frequency?"
+    },
+    {
+      "expected_answer": "No charge",
+      "gold_fact_id": "F05",
+      "id": "SYN-QA-021",
+      "question": "What does tutoring cost?"
+    },
+    {
+      "expected_answer": "08:30",
+      "gold_fact_id": "F01",
+      "id": "SYN-QA-022",
+      "question": "When does the library open?"
+    },
+    {
+      "expected_answer": "14 days",
+      "gold_fact_id": "F02",
+      "id": "SYN-QA-023",
+      "question": "What is the library loan period?"
+    },
+    {
+      "expected_answer": "Not available in the supplied source.",
+      "gold_fact_id": null,
+      "id": "SYN-QA-024",
+      "question": "Who leads the makerspace orientation?"
+    }
+  ]
+}

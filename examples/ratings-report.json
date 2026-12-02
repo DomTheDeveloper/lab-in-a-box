@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "evaluation": {
+      "agreement": 0.6666666666666666,
+      "cohen_kappa": 0.49999999999999994,
+      "incomplete_n": 0,
+      "paired_n": 6,
+      "suppressed": false
+    },
+    "reproducibility": {
+      "agreement": 0.6666666666666666,
+      "cohen_kappa": 0.49999999999999994,
+      "incomplete_n": 0,
+      "paired_n": 6,
+      "suppressed": false
+    },
+    "research_question": {
+      "agreement": 0.6666666666666666,
+      "cohen_kappa": 0.49999999999999994,
+      "incomplete_n": 0,
+      "paired_n": 6,
+      "suppressed": false
+    }
+  },
+  "data_kind": "synthetic",
+  "input_sha256": "b0835038ae67224eb9de4ccf2f1649d6a598b54fa2167eee052fff66dad972e0",
+  "notes": [
+    "Unweighted Cohen kappa uses independently assigned original ratings.",
+    "Undefined agreement or kappa is null, never silently replaced with zero.",
+    "Incomplete pairs are counted and excluded; adjudicated scores must be stored separately.",
+    "This is a descriptive agreement check, not a validation of the rubric."
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,342 @@
+{
+  "raw_records": [
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-018",
+      "temperature_c": 23.91
+    },
+    {
+      "category": "unknown",
+      "sample_id": "SYN-SENSOR-007",
+      "temperature_c": 32.09
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-045",
+      "temperature_c": 10.15
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-012",
+      "temperature_c": 21.64
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-027",
+      "temperature_c": 10.5
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-004",
+      "temperature_c": 14.03
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-057",
+      "temperature_c": 12.62
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-040",
+      "temperature_c": 23.59
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-041",
+      "temperature_c": 27.02
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-039",
+      "temperature_c": 31.27
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-033",
+      "temperature_c": 22.48
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-011",
+      "temperature_c": 13.9
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-001",
+      "temperature_c": 25.26
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-023",
+      "temperature_c": 500
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-047",
+      "temperature_c": 10.73
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-033",
+      "temperature_c": 22.48
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-034",
+      "temperature_c": 34.27
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-019",
+      "temperature_c": 29.85
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-013",
+      "temperature_c": 8.72
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-031",
+      "temperature_c": 29.79
+    },
+    {
+      "category": "unknown",
+      "sample_id": "SYN-SENSOR-020",
+      "temperature_c": 8.18
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-051",
+      "temperature_c": 17.99
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-022",
+      "temperature_c": 26.85
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-006",
+      "temperature_c": 500
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-060",
+      "temperature_c": 18.25
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-056",
+      "temperature_c": 24.45
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-004",
+      "temperature_c": 14.03
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-054",
+      "temperature_c": 33.29
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-002",
+      "temperature_c": 8.68
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-025",
+      "temperature_c": 33.84
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-001",
+      "temperature_c": 25.26
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-049",
+      "temperature_c": 25.16
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-043",
+      "temperature_c": "14.15"
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-011",
+      "temperature_c": 13.9
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-024",
+      "temperature_c": 12.2
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-048",
+      "temperature_c": 15.51
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-028",
+      "temperature_c": 10.61
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-038",
+      "temperature_c": 24.7
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-044",
+      "temperature_c": 15.81
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-035",
+      "temperature_c": 18.22
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-036",
+      "temperature_c": 22.91
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-016",
+      "temperature_c": 22.71
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-009",
+      "temperature_c": null
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-017",
+      "temperature_c": null
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-010",
+      "temperature_c": 8.8
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-030",
+      "temperature_c": 24.3
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-050",
+      "temperature_c": 17.85
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-058",
+      "temperature_c": 27.69
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-032",
+      "temperature_c": "27.7"
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-026",
+      "temperature_c": 17.09
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-055",
+      "temperature_c": 25.5
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-059",
+      "temperature_c": 12.41
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-046",
+      "temperature_c": 14.29
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-037",
+      "temperature_c": 30.39
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-014",
+      "temperature_c": 13.37
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-005",
+      "temperature_c": 27.88
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-018",
+      "temperature_c": 23.91
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-026",
+      "temperature_c": 17.09
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-021",
+      "temperature_c": "29.76"
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-052",
+      "temperature_c": 13.66
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-003",
+      "temperature_c": null
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-053",
+      "temperature_c": 15.21
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-015",
+      "temperature_c": 25.55
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-008",
+      "temperature_c": "10.35"
+    },
+    {
+      "category": "warm",
+      "sample_id": "SYN-SENSOR-042",
+      "temperature_c": 9.24
+    },
+    {
+      "category": "cool",
+      "sample_id": "SYN-SENSOR-029",
+      "temperature_c": 30.88
+    }
+  ],
+  "schema": {
+    "category": [
+      "warm",
+      "cool"
+    ],
+    "sample_id": "SYN-SENSOR-NNN, unique after cleaning",
+    "temperature_c": "finite number in [-20,60]"
+  }
+}

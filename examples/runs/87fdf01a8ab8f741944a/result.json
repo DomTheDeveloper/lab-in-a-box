@@ -1,0 +1,693 @@
+{
+  "created_at": "2026-12-02T10:02:58.470939+00:00",
+  "data_kind": "synthetic",
+  "dataset": {
+    "abstention_answer": "Not available in the supplied source.",
+    "facts": [
+      {
+        "answer": "08:30",
+        "id": "F01",
+        "terms": [
+          "open",
+          "opens",
+          "opening",
+          "hours"
+        ],
+        "text": "The fictional Sequoia Campus library opens at 08:30 on weekdays.",
+        "topic": "library"
+      },
+      {
+        "answer": "14 days",
+        "id": "F02",
+        "terms": [
+          "borrow",
+          "loan",
+          "loans",
+          "books"
+        ],
+        "text": "The Sequoia Campus library lends ordinary books for 14 days.",
+        "topic": "library"
+      },
+      {
+        "answer": "Room 210",
+        "id": "F03",
+        "terms": [
+          "room",
+          "meet",
+          "meeting",
+          "meets"
+        ],
+        "text": "The fictional robotics club meets in Room 210.",
+        "topic": "robotics"
+      },
+      {
+        "answer": "20 minutes",
+        "id": "F04",
+        "terms": [
+          "depart",
+          "departs",
+          "frequency",
+          "interval"
+        ],
+        "text": "The fictional campus shuttle departs every 20 minutes.",
+        "topic": "shuttle"
+      },
+      {
+        "answer": "No charge",
+        "id": "F05",
+        "terms": [
+          "cost",
+          "price",
+          "fee",
+          "pay"
+        ],
+        "text": "Peer tutoring at the fictional campus has no charge.",
+        "topic": "tutoring"
+      },
+      {
+        "answer": "18:00",
+        "id": "F06",
+        "terms": [
+          "close",
+          "closes",
+          "closing",
+          "hours"
+        ],
+        "text": "The fictional campus helpdesk closes at 18:00 on weekdays.",
+        "topic": "helpdesk"
+      },
+      {
+        "answer": "0.15 credits",
+        "id": "F07",
+        "terms": [
+          "color",
+          "colour",
+          "page",
+          "cost"
+        ],
+        "text": "One color printer page at the fictional campus costs 0.15 credits.",
+        "topic": "printer"
+      },
+      {
+        "answer": "Safety orientation",
+        "id": "F08",
+        "terms": [
+          "training",
+          "orientation",
+          "access",
+          "required"
+        ],
+        "text": "The fictional makerspace requires a safety orientation for access.",
+        "topic": "makerspace"
+      }
+    ],
+    "questions": [
+      {
+        "expected_answer": "14 days",
+        "gold_fact_id": "F02",
+        "id": "SYN-QA-001",
+        "question": "How long may a volume stay checked out?"
+      },
+      {
+        "expected_answer": "Room 210",
+        "gold_fact_id": "F03",
+        "id": "SYN-QA-002",
+        "question": "Which room is the robotics meeting in?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-003",
+        "question": "What is the shuttle ticket price?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-004",
+        "question": "How much is parking?"
+      },
+      {
+        "expected_answer": "Safety orientation",
+        "gold_fact_id": "F08",
+        "id": "SYN-QA-005",
+        "question": "What training is required for makerspace access?"
+      },
+      {
+        "expected_answer": "18:00",
+        "gold_fact_id": "F06",
+        "id": "SYN-QA-006",
+        "question": "When does the helpdesk close?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-007",
+        "question": "What is the robotics membership fee?"
+      },
+      {
+        "expected_answer": "18:00",
+        "gold_fact_id": "F06",
+        "id": "SYN-QA-008",
+        "question": "What are helpdesk hours?"
+      },
+      {
+        "expected_answer": "08:30",
+        "gold_fact_id": "F01",
+        "id": "SYN-QA-009",
+        "question": "When can I first enter the book building?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-010",
+        "question": "When does the library cafe close?"
+      },
+      {
+        "expected_answer": "08:30",
+        "gold_fact_id": "F01",
+        "id": "SYN-QA-011",
+        "question": "What are the library opening hours?"
+      },
+      {
+        "expected_answer": "0.15 credits",
+        "gold_fact_id": "F07",
+        "id": "SYN-QA-012",
+        "question": "How much is a color printer page?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-013",
+        "question": "What is tomorrow's weather?"
+      },
+      {
+        "expected_answer": "20 minutes",
+        "gold_fact_id": "F04",
+        "id": "SYN-QA-014",
+        "question": "How often does the shuttle depart?"
+      },
+      {
+        "expected_answer": "No charge",
+        "gold_fact_id": "F05",
+        "id": "SYN-QA-015",
+        "question": "What is the tutoring fee?"
+      },
+      {
+        "expected_answer": "14 days",
+        "gold_fact_id": "F02",
+        "id": "SYN-QA-016",
+        "question": "How long can I borrow library books?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-017",
+        "question": "What is the library late return fine?"
+      },
+      {
+        "expected_answer": "Room 210",
+        "gold_fact_id": "F03",
+        "id": "SYN-QA-018",
+        "question": "Where does robotics meet?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-019",
+        "question": "Which holidays close the helpdesk?"
+      },
+      {
+        "expected_answer": "20 minutes",
+        "gold_fact_id": "F04",
+        "id": "SYN-QA-020",
+        "question": "What is the shuttle frequency?"
+      },
+      {
+        "expected_answer": "No charge",
+        "gold_fact_id": "F05",
+        "id": "SYN-QA-021",
+        "question": "What does tutoring cost?"
+      },
+      {
+        "expected_answer": "08:30",
+        "gold_fact_id": "F01",
+        "id": "SYN-QA-022",
+        "question": "When does the library open?"
+      },
+      {
+        "expected_answer": "14 days",
+        "gold_fact_id": "F02",
+        "id": "SYN-QA-023",
+        "question": "What is the library loan period?"
+      },
+      {
+        "expected_answer": "Not available in the supplied source.",
+        "gold_fact_id": null,
+        "id": "SYN-QA-024",
+        "question": "Who leads the makerspace orientation?"
+      }
+    ]
+  },
+  "dataset_digest": "d63d462f328655bffe5ee18d892307abc66238e6cd4cd96f4bff8a6d906b1f41",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "linux",
+    "python": "3.12.16"
+  },
+  "limitations": [
+    "No LLM, pretrained model, API, or generated natural-language model response is used.",
+    "These fictional questions are a transparent harness fixture, not a realistic language benchmark.",
+    "Lexical overlap can answer an unanswerable question incorrectly; a citation alone does not prove relevance.",
+    "Exact matching treats paraphrases as different answers. Review error categories before interpreting accuracy."
+  ],
+  "method": "Topic matching versus lexical, source-linked extraction; exact answer evaluation.",
+  "models": [
+    {
+      "id": "scripted",
+      "label": "Topic-only scripted baseline",
+      "metrics": {
+        "abstention_recall": 0,
+        "accuracy": 0.5,
+        "answerable_accuracy": 0.75,
+        "api_cost_usd": 0.0,
+        "citation_coverage": 0,
+        "external_api_calls": 0,
+        "incorrect_answer_rate": 0.5,
+        "sample_count": 24
+      },
+      "predictions": [
+        {
+          "abstained": false,
+          "answer": "Ask the campus office",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-001",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Room 210",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-002",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "20 minutes",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-003",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Ask the campus office",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-004",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Safety orientation",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-005",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-006",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Room 210",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-007",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-008",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Ask the campus office",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-009",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-010",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-011",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "0.15 credits",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-012",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Ask the campus office",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-013",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "20 minutes",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-014",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "No charge",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-015",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-016",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-017",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Room 210",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-018",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-019",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "20 minutes",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-020",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "No charge",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-021",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-022",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-023",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Safety orientation",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-024",
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "grounded",
+      "label": "Lexical extractive baseline",
+      "metrics": {
+        "abstention_recall": 0.75,
+        "accuracy": 0.8333333333333334,
+        "answerable_accuracy": 0.875,
+        "api_cost_usd": 0.0,
+        "citation_coverage": 1,
+        "external_api_calls": 0,
+        "incorrect_answer_rate": 0.125,
+        "sample_count": 24
+      },
+      "predictions": [
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-001",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Room 210",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-002",
+          "source_id": "F03"
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-003",
+          "source_id": null
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-004",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Safety orientation",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-005",
+          "source_id": "F08"
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-006",
+          "source_id": "F06"
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-007",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-008",
+          "source_id": "F06"
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": true,
+          "correct": false,
+          "example_id": "SYN-QA-009",
+          "source_id": null
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-010",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-011",
+          "source_id": "F01"
+        },
+        {
+          "abstained": false,
+          "answer": "0.15 credits",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-012",
+          "source_id": "F07"
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-013",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "20 minutes",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-014",
+          "source_id": "F04"
+        },
+        {
+          "abstained": false,
+          "answer": "No charge",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-015",
+          "source_id": "F05"
+        },
+        {
+          "abstained": false,
+          "answer": "14 days",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-016",
+          "source_id": "F02"
+        },
+        {
+          "abstained": true,
+          "answer": "Not available in the supplied source.",
+          "answerable": false,
+          "correct": true,
+          "example_id": "SYN-QA-017",
+          "source_id": null
+        },
+        {
+          "abstained": false,
+          "answer": "Room 210",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-018",
+          "source_id": "F03"
+        },
+        {
+          "abstained": false,
+          "answer": "18:00",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-019",
+          "source_id": "F06"
+        },
+        {
+          "abstained": false,
+          "answer": "20 minutes",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-020",
+          "source_id": "F04"
+        },
+        {
+          "abstained": false,
+          "answer": "No charge",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-021",
+          "source_id": "F05"
+        },
+        {
+          "abstained": false,
+          "answer": "08:30",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-022",
+          "source_id": "F01"
+        },
+        {
+          "abstained": false,
+          "answer": "14 days",
+          "answerable": true,
+          "correct": true,
+          "example_id": "SYN-QA-023",
+          "source_id": "F02"
+        },
+        {
+          "abstained": false,
+          "answer": "Safety orientation",
+          "answerable": false,
+          "correct": false,
+          "example_id": "SYN-QA-024",
+          "source_id": "F08"
+        }
+      ]
+    }
+  ],
+  "pod_id": "llm-evaluation",
+  "question": "How do answer accuracy, abstention, and source support differ between two local QA baselines?",
+  "result_sha256": "396848fba1193d3f8c5ef7a749381c36b2ad72b131c363f7f58cfd5d98e88d13",
+  "run_id": "87fdf01a8ab8f741944a",
+  "runtime_ms": 0.532043,
+  "sample_size": 24,
+  "schema_version": 1,
+  "seed": 42,
+  "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+  "title": "Grounded answer evaluation",
+  "version": "1.0.0"
+}

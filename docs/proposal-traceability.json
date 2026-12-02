@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "project": "NU AI Foundry",
+  "source_status": "Recovered conversation requirements; original standalone file not located",
+  "coverage_meaning": "Software and preparation deliverables; not evidence of institutional approval or completed human research",
+  "requirements": [
+    {
+      "id": "R01",
+      "requirement": "Online student/faculty/staff pods",
+      "status": "implemented",
+      "paths": [
+        "docs/operations.md",
+        "templates/pod-charter.md",
+        "config/cohort.json"
+      ]
+    },
+    {
+      "id": "R02",
+      "requirement": "Reusable Lab-in-a-Box",
+      "status": "implemented",
+      "paths": [
+        "labbox/__main__.py",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "id": "R03",
+      "requirement": "IRB preparation",
+      "status": "implemented",
+      "paths": [
+        "docs/irb-preparation.md",
+        "templates/irb-protocol.md",
+        "templates/consent.md",
+        "templates/recruitment.md"
+      ]
+    },
+    {
+      "id": "R04",
+      "requirement": "Data governance",
+      "status": "implemented",
+      "paths": [
+        "docs/data-management.md",
+        "templates/data-management-plan.md",
+        ".gitignore",
+        "labbox/study.py"
+      ]
+    },
+    {
+      "id": "R05",
+      "requirement": "Model and data cards",
+      "status": "implemented",
+      "paths": [
+        "templates/model-card.md",
+        "templates/dataset-card.md",
+        "pods/retrieval/model-card.md",
+        "pods/retrieval/data-card.md"
+      ]
+    },
+    {
+      "id": "R06",
+      "requirement": "Authorship and AI use",
+      "status": "implemented",
+      "paths": [
+        "docs/authorship-and-ai-use.md",
+        "templates/contribution-log.csv"
+      ]
+    },
+    {
+      "id": "R07",
+      "requirement": "Evaluation harness",
+      "status": "implemented",
+      "paths": [
+        "labbox/experiments.py",
+        "labbox/evaluation.py",
+        "labbox/metrics.py",
+        "tests/test_metrics.py"
+      ]
+    },
+    {
+      "id": "R08",
+      "requirement": "Project scaffolds",
+      "status": "implemented",
+      "paths": [
+        "labbox/scaffold.py",
+        "templates/experiment-plan.md"
+      ]
+    },
+    {
+      "id": "R09",
+      "requirement": "Experiment tracking",
+      "status": "implemented",
+      "paths": [
+        "labbox/store.py",
+        "tests/test_store_server.py"
+      ]
+    },
+    {
+      "id": "R10",
+      "requirement": "Compute budgeting",
+      "status": "implemented",
+      "paths": [
+        "config/budget.json",
+        "labbox/budget.py",
+        "docs/budget-and-reporting.md",
+        "templates/expense-request.md"
+      ]
+    },
+    {
+      "id": "R11",
+      "requirement": "Reproducibility",
+      "status": "implemented",
+      "paths": [
+        "tools/build_release.py",
+        "tools/check_repository.py",
+        ".github/workflows/ci.yml",
+        "docs/reproducibility-and-release.md"
+      ]
+    },
+    {
+      "id": "R12",
+      "requirement": "Virtual-engagement evaluation",
+      "status": "implemented",
+      "paths": [
+        "docs/study-protocol.md",
+        "docs/analysis-plan.md",
+        "docs/measurement-instruments.md",
+        "labbox/study.py"
+      ]
+    },
+    {
+      "id": "R13",
+      "requirement": "Collaboration-tool pilot",
+      "status": "implemented",
+      "paths": [
+        "templates/collaboration-pilot.md",
+        "templates/weekly-diary.md"
+      ]
+    },
+    {
+      "id": "R14",
+      "requirement": "Faculty/staff operating roles",
+      "status": "implemented",
+      "paths": [
+        "docs/operations.md",
+        "docs/instructor-onboarding.md"
+      ]
+    },
+    {
+      "id": "R15",
+      "requirement": "Scale across terms",
+      "status": "implemented",
+      "paths": [
+        "docs/cohort-handoff.md",
+        "templates/cohort-handoff.md",
+        "config/cohort.json"
+      ]
+    },
+    {
+      "id": "R16",
+      "requirement": "Four to six pod artifacts",
+      "status": "implemented",
+      "paths": [
+        "pods/llm-evaluation",
+        "pods/retrieval",
+        "pods/multimodal",
+        "pods/hci",
+        "pods/data-curation",
+        "pods/engagement",
+        "examples/runs"
+      ]
+    },
+    {
+      "id": "R17",
+      "requirement": "Engagement playbook",
+      "status": "implemented",
+      "paths": [
+        "docs/eight-week-playbook.md",
+        "docs/student-onboarding.md"
+      ]
+    },
+    {
+      "id": "R18",
+      "requirement": "Evaluation memo",
+      "status": "implemented",
+      "paths": [
+        "examples/evaluation-memo.md",
+        "templates/evaluation-memo.md"
+      ]
+    },
+    {
+      "id": "R19",
+      "requirement": "Showcase site",
+      "status": "implemented",
+      "paths": [
+        "site/index.html",
+        "site/app.js",
+        "site/styles.css",
+        "site/data.json",
+        ".github/workflows/pages.yml"
+      ]
+    },
+    {
+      "id": "R20",
+      "requirement": "Grant and final reporting",
+      "status": "implemented",
+      "paths": [
+        "templates/quarterly-report.md",
+        "templates/final-report.md",
+        "docs/budget-and-reporting.md"
+      ]
+    },
+    {
+      "id": "R21",
+      "requirement": "Human ratings and error taxonomies",
+      "status": "implemented",
+      "paths": [
+        "labbox/ratings.py",
+        "templates/artifact-rubric.md",
+        "templates/rating-workflow.md",
+        "templates/error-taxonomy.md"
+      ]
+    },
+    {
+      "id": "R22",
+      "requirement": "Accessibility and participation alternatives",
+      "status": "implemented",
+      "paths": [
+        "docs/accessibility.md",
+        "site/index.html",
+        "tools/browser_smoke.py"
+      ]
+    }
+  ]
+}

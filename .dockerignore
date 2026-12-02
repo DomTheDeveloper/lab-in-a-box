@@ -1,0 +1,9 @@
+.git
+workspace
+**/private
+data/raw
+data/restricted
+.venv
+__pycache__
+*.sqlite3
+.env*

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "pod_id": "multimodal",
+  "title": "Synthetic feature fusion",
+  "seed": 42,
+  "data_kind": "synthetic",
+  "runner": "labbox.experiments:run_pod",
+  "cost_policy": {
+    "external_api_calls": 0,
+    "api_cost_usd": 0
+  },
+  "reference_sample_size": 45,
+  "note": "Reference manifest. Pass pod_id and seed explicitly to the CLI. Synthetic results are not human-study findings."
+}

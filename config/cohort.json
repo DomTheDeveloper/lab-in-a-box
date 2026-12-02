@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "cohort_id": "foundry-reference-2026",
+  "status": "preparation",
+  "byline": "Dom the Developer",
+  "protocol_version": "1.0.0",
+  "weeks": 8,
+  "pod_count": 6,
+  "students_per_pod_min": 3,
+  "students_per_pod_max": 6,
+  "mentor_per_pod": 1,
+  "reference_demo_students_per_pod": 4,
+  "human_research_started": false,
+  "institutional_determination": "pending",
+  "funding_period_confirmation": "pending",
+  "design_note": "Eight weeks is a new operational design; recovered proposal specifies 4–6 pods of 3–6 students and a mentor."
+}

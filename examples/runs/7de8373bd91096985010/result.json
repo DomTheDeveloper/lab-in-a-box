@@ -1,0 +1,2232 @@
+{
+  "analysis": {
+    "complete_case_count": 22,
+    "mean_pod_belonging_change": 0.2916666666666667,
+    "mean_pod_confidence_change": 0.5972222222222222,
+    "missing_post_count": 2,
+    "pod_changes": [
+      {
+        "belonging_change": 0.25,
+        "confidence_change": 0.25,
+        "paired_count": 4,
+        "pod_id": "SYN-POD-01"
+      },
+      {
+        "belonging_change": -0.6666666666666666,
+        "confidence_change": 0.3333333333333333,
+        "paired_count": 3,
+        "pod_id": "SYN-POD-02"
+      },
+      {
+        "belonging_change": 0.5,
+        "confidence_change": 0.25,
+        "paired_count": 4,
+        "pod_id": "SYN-POD-03"
+      },
+      {
+        "belonging_change": 0.25,
+        "confidence_change": 1,
+        "paired_count": 4,
+        "pod_id": "SYN-POD-04"
+      },
+      {
+        "belonging_change": 0.6666666666666666,
+        "confidence_change": 1,
+        "paired_count": 3,
+        "pod_id": "SYN-POD-05"
+      },
+      {
+        "belonging_change": 0.75,
+        "confidence_change": 0.75,
+        "paired_count": 4,
+        "pod_id": "SYN-POD-06"
+      }
+    ],
+    "rater_agreement": 0.5555555555555556,
+    "rater_kappa": 0.40495867768595045
+  },
+  "created_at": "2026-12-02T10:02:58.545543+00:00",
+  "data_kind": "synthetic",
+  "dataset": {
+    "artifact_ratings": [
+      {
+        "artifact_id": "SYN-ARTIFACT-001",
+        "rater_a": 2,
+        "rater_b": 2
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-002",
+        "rater_a": 1,
+        "rater_b": 2
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-003",
+        "rater_a": 2,
+        "rater_b": 2
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-004",
+        "rater_a": 1,
+        "rater_b": 1
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-005",
+        "rater_a": 3,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-006",
+        "rater_a": 4,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-007",
+        "rater_a": 1,
+        "rater_b": 2
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-008",
+        "rater_a": 3,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-009",
+        "rater_a": 4,
+        "rater_b": 4
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-010",
+        "rater_a": 3,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-011",
+        "rater_a": 1,
+        "rater_b": 1
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-012",
+        "rater_a": 4,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-013",
+        "rater_a": 1,
+        "rater_b": 1
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-014",
+        "rater_a": 4,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-015",
+        "rater_a": 1,
+        "rater_b": 1
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-016",
+        "rater_a": 2,
+        "rater_b": 3
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-017",
+        "rater_a": 3,
+        "rater_b": 2
+      },
+      {
+        "artifact_id": "SYN-ARTIFACT-018",
+        "rater_a": 2,
+        "rater_b": 1
+      }
+    ],
+    "participants": [
+      {
+        "belonging_post": 2,
+        "belonging_pre": 2,
+        "confidence_post": 2,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-001",
+        "pod_id": "SYN-POD-01"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 2,
+        "confidence_post": 2,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-002",
+        "pod_id": "SYN-POD-01"
+      },
+      {
+        "belonging_post": 1,
+        "belonging_pre": 2,
+        "confidence_post": 4,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-003",
+        "pod_id": "SYN-POD-01"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 2,
+        "confidence_post": 3,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-004",
+        "pod_id": "SYN-POD-01"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 4,
+        "confidence_post": 4,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-005",
+        "pod_id": "SYN-POD-02"
+      },
+      {
+        "belonging_post": 2,
+        "belonging_pre": 2,
+        "confidence_post": 2,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-006",
+        "pod_id": "SYN-POD-02"
+      },
+      {
+        "belonging_post": 1,
+        "belonging_pre": 2,
+        "confidence_post": 3,
+        "confidence_pre": 2,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-007",
+        "pod_id": "SYN-POD-02"
+      },
+      {
+        "belonging_post": null,
+        "belonging_pre": 4,
+        "confidence_post": null,
+        "confidence_pre": 4,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-008",
+        "pod_id": "SYN-POD-02"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 2,
+        "confidence_post": 4,
+        "confidence_pre": 4,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-009",
+        "pod_id": "SYN-POD-03"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 1,
+        "confidence_pre": 2,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-010",
+        "pod_id": "SYN-POD-03"
+      },
+      {
+        "belonging_post": 2,
+        "belonging_pre": 2,
+        "confidence_post": 2,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-011",
+        "pod_id": "SYN-POD-03"
+      },
+      {
+        "belonging_post": 2,
+        "belonging_pre": 2,
+        "confidence_post": 2,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-012",
+        "pod_id": "SYN-POD-03"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 3,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-013",
+        "pod_id": "SYN-POD-04"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 5,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-014",
+        "pod_id": "SYN-POD-04"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 4,
+        "confidence_post": 4,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-015",
+        "pod_id": "SYN-POD-04"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 4,
+        "confidence_post": 1,
+        "confidence_pre": 2,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-016",
+        "pod_id": "SYN-POD-04"
+      },
+      {
+        "belonging_post": 3,
+        "belonging_pre": 2,
+        "confidence_post": 4,
+        "confidence_pre": 2,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-017",
+        "pod_id": "SYN-POD-05"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 4,
+        "confidence_post": 4,
+        "confidence_pre": 4,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-018",
+        "pod_id": "SYN-POD-05"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 2,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-019",
+        "pod_id": "SYN-POD-05"
+      },
+      {
+        "belonging_post": null,
+        "belonging_pre": 3,
+        "confidence_post": null,
+        "confidence_pre": 2,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-020",
+        "pod_id": "SYN-POD-05"
+      },
+      {
+        "belonging_post": 5,
+        "belonging_pre": 4,
+        "confidence_post": 1,
+        "confidence_pre": 1,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-021",
+        "pod_id": "SYN-POD-06"
+      },
+      {
+        "belonging_post": 2,
+        "belonging_pre": 2,
+        "confidence_post": 5,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-022",
+        "pod_id": "SYN-POD-06"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 3,
+        "confidence_pre": 4,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-023",
+        "pod_id": "SYN-POD-06"
+      },
+      {
+        "belonging_post": 4,
+        "belonging_pre": 3,
+        "confidence_post": 5,
+        "confidence_pre": 3,
+        "data_kind": "synthetic",
+        "participant_id": "SYN-ENG-024",
+        "pod_id": "SYN-POD-06"
+      }
+    ],
+    "survey_scale": {
+      "instrument_status": "unvalidated demonstration items",
+      "maximum": 5,
+      "minimum": 1
+    },
+    "weekly_activity": [
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 2
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 4
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 6
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 7
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-001",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 4
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 5
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 6
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 7
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-002",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 1
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 2
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 4
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 7
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-003",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-01",
+        "week": 1
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 2
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 3
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 4
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 5
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 6
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-01",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-004",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-01",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 1
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 2
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 3
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 5
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 7
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-005",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 1
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 4
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 6
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 7
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-006",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 1
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 2
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 3
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 5
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 6
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-007",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 1
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 2
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 4
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 5
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-02",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-02",
+        "week": 7
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-008",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-02",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 1
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 4
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 5
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 6
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 7
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-009",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 8
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 3
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 4
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 5
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 7
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-010",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 8
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 1
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 3
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 4
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 5
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 6
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 7
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-011",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 1
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 2
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 4
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-03",
+        "week": 5
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-03",
+        "week": 6
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-012",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-03",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 1
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 2
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 3
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 5
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 7
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-013",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 1
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 2
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 5
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 6
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 7
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-014",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 1
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 2
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 4
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 5
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-04",
+        "week": 7
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-015",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 8
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 1
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 2
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 4
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 5
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-04",
+        "week": 6
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-016",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-04",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 1
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 3
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 4
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 5
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 6
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 7
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-017",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 8
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 1
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 5
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 6
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-018",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 8
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 4
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 6
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 7
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-019",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 1
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 3
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 4
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-05",
+        "week": 5
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-05",
+        "week": 6
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 7
+      },
+      {
+        "contributions": 5,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-020",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-05",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 2
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 3
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 4
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 6
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 7
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-021",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 8
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 1
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 5
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 6
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 7
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-022",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 1
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 2
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 3
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 4
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 5
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 6
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 7
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-023",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 8
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 1
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 2
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 3
+      },
+      {
+        "contributions": 1,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 0,
+        "pod_id": "SYN-POD-06",
+        "week": 4
+      },
+      {
+        "contributions": 3,
+        "meeting_attended": false,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 5
+      },
+      {
+        "contributions": 2,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 6
+      },
+      {
+        "contributions": 4,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 2,
+        "pod_id": "SYN-POD-06",
+        "week": 7
+      },
+      {
+        "contributions": 0,
+        "meeting_attended": true,
+        "participant_id": "SYN-ENG-024",
+        "peer_reviews": 1,
+        "pod_id": "SYN-POD-06",
+        "week": 8
+      }
+    ]
+  },
+  "dataset_digest": "bec3834a2a1f3e51be70be5e4c611a086396d0c70fbc8e30ffa6542b9780ed9d",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "linux",
+    "python": "3.12.16"
+  },
+  "limitations": [
+    "All participants, activity, surveys, and ratings are synthetic; no student study has been conducted by this program.",
+    "Survey scores use unvalidated teaching items and are descriptive ordinal summaries.",
+    "Pre/post surveys use the same 22 complete pairs; activity uses the full cohort of 24. Missing post responses are not imputed.",
+    "Six pods provide feasibility information, not a powered efficacy trial. No student-level significance test or causal claim is made.",
+    "Unweighted kappa is a reference agreement measure; the demonstration's ordinal ratings may warrant a prespecified weighted measure in real research."
+  ],
+  "method": "Complete-case descriptive surveys, all-cohort weekly activity, equal-weight pod changes, and two-reviewer agreement.",
+  "models": [
+    {
+      "id": "pre",
+      "label": "Baseline / week one",
+      "metrics": {
+        "active_participation_rate": 0.75,
+        "api_cost_usd": 0.0,
+        "belonging_mean": 2.727272727272727,
+        "cohort_count": 24,
+        "confidence_mean": 2.409090909090909,
+        "external_api_calls": 0,
+        "mean_contributions": 2.0416666666666665,
+        "mean_peer_reviews": 1.1666666666666667,
+        "meeting_attendance_rate": 0.75,
+        "paired_respondents": 22
+      },
+      "predictions": [
+        {
+          "belonging": 2,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-001",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 2,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-002",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 2,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-003",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 2,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-004",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 4,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-005",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 2,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-006",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-007",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 2,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-009",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 3,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-010",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 2,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-011",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 2,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-012",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 3,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-013",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 3,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-014",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 4,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-015",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 4,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-016",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-017",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 4,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-018",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 3,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-019",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 4,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-021",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 2,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-022",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 3,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-023",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 3,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-024",
+          "pod_id": "SYN-POD-06"
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "label": "Follow-up / week eight",
+      "metrics": {
+        "active_participation_rate": 0.75,
+        "api_cost_usd": 0.0,
+        "belonging_mean": 3.0454545454545454,
+        "cohort_count": 24,
+        "confidence_mean": 3,
+        "external_api_calls": 0,
+        "mean_contributions": 1.9583333333333333,
+        "mean_peer_reviews": 0.75,
+        "meeting_attendance_rate": 0.6666666666666666,
+        "paired_respondents": 22
+      },
+      "predictions": [
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-001",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 3,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-002",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 1,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-003",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 3,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-004",
+          "pod_id": "SYN-POD-01"
+        },
+        {
+          "belonging": 3,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-005",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-006",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 1,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-007",
+          "pod_id": "SYN-POD-02"
+        },
+        {
+          "belonging": 3,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-009",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 4,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-010",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-011",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 2,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-012",
+          "pod_id": "SYN-POD-03"
+        },
+        {
+          "belonging": 4,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-013",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 4,
+          "confidence": 5,
+          "participant_id": "SYN-ENG-014",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 3,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-015",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 4,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-016",
+          "pod_id": "SYN-POD-04"
+        },
+        {
+          "belonging": 3,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-017",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 4,
+          "confidence": 4,
+          "participant_id": "SYN-ENG-018",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 4,
+          "confidence": 2,
+          "participant_id": "SYN-ENG-019",
+          "pod_id": "SYN-POD-05"
+        },
+        {
+          "belonging": 5,
+          "confidence": 1,
+          "participant_id": "SYN-ENG-021",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 2,
+          "confidence": 5,
+          "participant_id": "SYN-ENG-022",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 4,
+          "confidence": 3,
+          "participant_id": "SYN-ENG-023",
+          "pod_id": "SYN-POD-06"
+        },
+        {
+          "belonging": 4,
+          "confidence": 5,
+          "participant_id": "SYN-ENG-024",
+          "pod_id": "SYN-POD-06"
+        }
+      ]
+    }
+  ],
+  "pod_id": "engagement",
+  "question": "How can a small cohort report participation and paired surveys without overstating evidence?",
+  "result_sha256": "415d4b280328a0e81fbe0ed6da3c28ba41519ab6145f3a861617bcc8bef0c778",
+  "run_id": "7de8373bd91096985010",
+  "runtime_ms": 0.904844,
+  "sample_size": 24,
+  "schema_version": 1,
+  "seed": 42,
+  "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+  "title": "Virtual research engagement",
+  "version": "1.0.0"
+}

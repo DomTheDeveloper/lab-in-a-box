@@ -1,0 +1,23 @@
+{
+  "template": true,
+  "status": "unfilled",
+  "run_id": null,
+  "pod_id": null,
+  "question": null,
+  "data_kind": null,
+  "software_commit": null,
+  "input_sha256": null,
+  "configuration_sha256": null,
+  "command": null,
+  "seed": null,
+  "environment": {},
+  "metrics": {},
+  "simulated_measurements": [],
+  "actual_cost_usd": null,
+  "limitations": [],
+  "deviations": [],
+  "independent_reproduction": {
+    "status": "not_recorded",
+    "record_reference": null
+  }
+}

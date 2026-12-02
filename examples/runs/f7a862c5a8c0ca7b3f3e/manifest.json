@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "path": "result.json",
+      "sha256": "c953e5f6dd9c9c025ac8330517cb9ae92a691800a957a4b5b38b376bb1514d12"
+    },
+    {
+      "path": "dataset.json",
+      "sha256": "1b77fad2707116d2ea324608fc3144999ade3e70b86f026ee5952d736f0c678f"
+    },
+    {
+      "path": "predictions.csv",
+      "sha256": "ae9c093b0b22a354035b227636d750ea4a9c357cec02bc8d0eb5cfb20f496866"
+    },
+    {
+      "path": "report.md",
+      "sha256": "be10692f550705ffb4c3ac3ac393dcb1c7bb352e9c4ea09a3f254272bb82a3aa"
+    }
+  ],
+  "run_id": "f7a862c5a8c0ca7b3f3e",
+  "schema_version": 1
+}

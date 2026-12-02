@@ -1,0 +1,947 @@
+{
+  "created_at": "2026-12-02T10:02:58.537225+00:00",
+  "data_kind": "synthetic",
+  "dataset": {
+    "simulation_parameters": {
+      "baseline_seconds_center": 96,
+      "baseline_success_probability": 0.75,
+      "guided_seconds_center": 78,
+      "guided_success_probability": 0.88
+    },
+    "trials": [
+      {
+        "completed": true,
+        "completion_seconds": 115.87,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-001",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 85.3,
+        "condition": "guided",
+        "errors": 0,
+        "order": 1,
+        "participant_id": "SYN-HCI-001",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 77.5,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 1,
+        "participant_id": "SYN-HCI-002",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 59.45,
+        "condition": "guided",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-002",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 92.83,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-003",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 88.41,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-003",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 105.31,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-004",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 82.39,
+        "condition": "guided",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-004",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 89.7,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-005",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 53.53,
+        "condition": "guided",
+        "errors": 0,
+        "order": 1,
+        "participant_id": "SYN-HCI-005",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 113.93,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-006",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 58.48,
+        "condition": "guided",
+        "errors": 0,
+        "order": 2,
+        "participant_id": "SYN-HCI-006",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 82.63,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-007",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 81.69,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-007",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 86.79,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-008",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 94.88,
+        "condition": "guided",
+        "errors": 0,
+        "order": 2,
+        "participant_id": "SYN-HCI-008",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 80.36,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-009",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 91.9,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-009",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 124.91,
+        "condition": "baseline",
+        "errors": 0,
+        "order": 1,
+        "participant_id": "SYN-HCI-010",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 99.18,
+        "condition": "guided",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-010",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 114.08,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-011",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 61.64,
+        "condition": "guided",
+        "errors": 0,
+        "order": 1,
+        "participant_id": "SYN-HCI-011",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 97.7,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-012",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 75.39,
+        "condition": "guided",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-012",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 102.76,
+        "condition": "baseline",
+        "errors": 6,
+        "order": 2,
+        "participant_id": "SYN-HCI-013",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 82.16,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-013",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 111.3,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-014",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 44.16,
+        "condition": "guided",
+        "errors": 4,
+        "order": 2,
+        "participant_id": "SYN-HCI-014",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 120.03,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-015",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 92.01,
+        "condition": "guided",
+        "errors": 0,
+        "order": 1,
+        "participant_id": "SYN-HCI-015",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 120.63,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-016",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 115.22,
+        "condition": "guided",
+        "errors": 0,
+        "order": 2,
+        "participant_id": "SYN-HCI-016",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 112.11,
+        "condition": "baseline",
+        "errors": 4,
+        "order": 2,
+        "participant_id": "SYN-HCI-017",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 75.08,
+        "condition": "guided",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-017",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 85.7,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-018",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 65.09,
+        "condition": "guided",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-018",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 104.28,
+        "condition": "baseline",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-019",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 61.21,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-019",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 138.1,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-020",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 97.17,
+        "condition": "guided",
+        "errors": 0,
+        "order": 2,
+        "participant_id": "SYN-HCI-020",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 83.68,
+        "condition": "baseline",
+        "errors": 2,
+        "order": 2,
+        "participant_id": "SYN-HCI-021",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 71.16,
+        "condition": "guided",
+        "errors": 1,
+        "order": 1,
+        "participant_id": "SYN-HCI-021",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 116.02,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 1,
+        "participant_id": "SYN-HCI-022",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 77.12,
+        "condition": "guided",
+        "errors": 0,
+        "order": 2,
+        "participant_id": "SYN-HCI-022",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 81.6,
+        "condition": "baseline",
+        "errors": 3,
+        "order": 2,
+        "participant_id": "SYN-HCI-023",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 68.53,
+        "condition": "guided",
+        "errors": 2,
+        "order": 1,
+        "participant_id": "SYN-HCI-023",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": false,
+        "completion_seconds": 111.68,
+        "condition": "baseline",
+        "errors": 5,
+        "order": 1,
+        "participant_id": "SYN-HCI-024",
+        "task_id": "synthetic-artifact-submission"
+      },
+      {
+        "completed": true,
+        "completion_seconds": 94.18,
+        "condition": "guided",
+        "errors": 1,
+        "order": 2,
+        "participant_id": "SYN-HCI-024",
+        "task_id": "synthetic-artifact-submission"
+      }
+    ]
+  },
+  "dataset_digest": "68a690e0df89ea0438f15b0447ff185ddd4a09f04c8027312246dc39fb39cdbd",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "linux",
+    "python": "3.12.16"
+  },
+  "limitations": [
+    "All 24 participant identifiers and task observations are simulated.",
+    "The generator assumes a guided-interface advantage. This is not evidence that an actual interface improves usability.",
+    "Completion time includes unsuccessful attempts; inspect completion rates alongside time.",
+    "The bootstrap interval demonstrates a calculation under independent simulated pairs, not a completed human-subject study."
+  ],
+  "method": "Paired synthetic task trials, alternating order; summarize all trials including incomplete attempts.",
+  "models": [
+    {
+      "id": "baseline",
+      "label": "Baseline interface",
+      "metrics": {
+        "api_cost_usd": 0.0,
+        "completion_rate": 0.6666666666666666,
+        "external_api_calls": 0,
+        "mean_errors": 2.2916666666666665,
+        "mean_seconds": 102.89583333333333,
+        "median_seconds": 104.795,
+        "trial_count": 24
+      },
+      "predictions": [
+        {
+          "completed": true,
+          "completion_seconds": 115.87,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-001",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 77.5,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 1,
+          "participant_id": "SYN-HCI-002",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 92.83,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-003",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 105.31,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-004",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 89.7,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-005",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 113.93,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-006",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 82.63,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-007",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 86.79,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-008",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 80.36,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-009",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 124.91,
+          "condition": "baseline",
+          "errors": 0,
+          "order": 1,
+          "participant_id": "SYN-HCI-010",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 114.08,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-011",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 97.7,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-012",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 102.76,
+          "condition": "baseline",
+          "errors": 6,
+          "order": 2,
+          "participant_id": "SYN-HCI-013",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 111.3,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-014",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 120.03,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-015",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 120.63,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-016",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 112.11,
+          "condition": "baseline",
+          "errors": 4,
+          "order": 2,
+          "participant_id": "SYN-HCI-017",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 85.7,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-018",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 104.28,
+          "condition": "baseline",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-019",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 138.1,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-020",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 83.68,
+          "condition": "baseline",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-021",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 116.02,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-022",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 81.6,
+          "condition": "baseline",
+          "errors": 3,
+          "order": 2,
+          "participant_id": "SYN-HCI-023",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 111.68,
+          "condition": "baseline",
+          "errors": 5,
+          "order": 1,
+          "participant_id": "SYN-HCI-024",
+          "task_id": "synthetic-artifact-submission"
+        }
+      ]
+    },
+    {
+      "id": "guided",
+      "label": "Guided interface",
+      "metrics": {
+        "api_cost_usd": 0.0,
+        "completion_rate": 0.875,
+        "external_api_calls": 0,
+        "mean_errors": 0.9166666666666666,
+        "mean_seconds": 78.13875,
+        "median_seconds": 79.405,
+        "trial_count": 24
+      },
+      "predictions": [
+        {
+          "completed": false,
+          "completion_seconds": 85.3,
+          "condition": "guided",
+          "errors": 0,
+          "order": 1,
+          "participant_id": "SYN-HCI-001",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 59.45,
+          "condition": "guided",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-002",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 88.41,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-003",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 82.39,
+          "condition": "guided",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-004",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 53.53,
+          "condition": "guided",
+          "errors": 0,
+          "order": 1,
+          "participant_id": "SYN-HCI-005",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 58.48,
+          "condition": "guided",
+          "errors": 0,
+          "order": 2,
+          "participant_id": "SYN-HCI-006",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 81.69,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-007",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 94.88,
+          "condition": "guided",
+          "errors": 0,
+          "order": 2,
+          "participant_id": "SYN-HCI-008",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 91.9,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-009",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 99.18,
+          "condition": "guided",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-010",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 61.64,
+          "condition": "guided",
+          "errors": 0,
+          "order": 1,
+          "participant_id": "SYN-HCI-011",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": false,
+          "completion_seconds": 75.39,
+          "condition": "guided",
+          "errors": 2,
+          "order": 2,
+          "participant_id": "SYN-HCI-012",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 82.16,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-013",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 44.16,
+          "condition": "guided",
+          "errors": 4,
+          "order": 2,
+          "participant_id": "SYN-HCI-014",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 92.01,
+          "condition": "guided",
+          "errors": 0,
+          "order": 1,
+          "participant_id": "SYN-HCI-015",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 115.22,
+          "condition": "guided",
+          "errors": 0,
+          "order": 2,
+          "participant_id": "SYN-HCI-016",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 75.08,
+          "condition": "guided",
+          "errors": 3,
+          "order": 1,
+          "participant_id": "SYN-HCI-017",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 65.09,
+          "condition": "guided",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-018",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 61.21,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-019",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 97.17,
+          "condition": "guided",
+          "errors": 0,
+          "order": 2,
+          "participant_id": "SYN-HCI-020",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 71.16,
+          "condition": "guided",
+          "errors": 1,
+          "order": 1,
+          "participant_id": "SYN-HCI-021",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 77.12,
+          "condition": "guided",
+          "errors": 0,
+          "order": 2,
+          "participant_id": "SYN-HCI-022",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 68.53,
+          "condition": "guided",
+          "errors": 2,
+          "order": 1,
+          "participant_id": "SYN-HCI-023",
+          "task_id": "synthetic-artifact-submission"
+        },
+        {
+          "completed": true,
+          "completion_seconds": 94.18,
+          "condition": "guided",
+          "errors": 1,
+          "order": 2,
+          "participant_id": "SYN-HCI-024",
+          "task_id": "synthetic-artifact-submission"
+        }
+      ]
+    }
+  ],
+  "paired_time_comparison": {
+    "bootstrap_resamples": 2000,
+    "ci_high": -16.994572916666673,
+    "ci_low": -32.403937500000005,
+    "confidence": 0.95,
+    "mean_after": 78.13875,
+    "mean_before": 102.89583333333333,
+    "mean_change": -24.757083333333334,
+    "median_change": -22.615000000000002,
+    "n": 24,
+    "sd_change": 19.56851674616468,
+    "standardized_change": -1.265148690341366
+  },
+  "pod_id": "hci",
+  "question": "What do paired task-completion summaries reveal in a simulated interface comparison?",
+  "result_sha256": "bbe4e4d79deb65707348d12b817b769a8abd00d11e48ec107ee38f67fc1f9f70",
+  "run_id": "43f99b8c73591cc75697",
+  "runtime_ms": 46.972924,
+  "sample_size": 24,
+  "schema_version": 1,
+  "seed": 42,
+  "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+  "title": "Usability measurement",
+  "version": "1.0.0"
+}

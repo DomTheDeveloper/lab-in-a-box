@@ -1,0 +1,1837 @@
+{
+  "budget": {
+    "award_ceiling_usd": 5000.0,
+    "categories": [
+      {
+        "approved_unpaid_usd": 0.0,
+        "category": "student_labor",
+        "paid_usd": 0.0,
+        "pending_usd": 0.0,
+        "planned_usd": 3000.0
+      },
+      {
+        "approved_unpaid_usd": 0.0,
+        "category": "compute",
+        "paid_usd": 0.0,
+        "pending_usd": 0.0,
+        "planned_usd": 900.0
+      },
+      {
+        "approved_unpaid_usd": 0.0,
+        "category": "accessibility",
+        "paid_usd": 0.0,
+        "pending_usd": 0.0,
+        "planned_usd": 500.0
+      },
+      {
+        "approved_unpaid_usd": 0.0,
+        "category": "participant_incentives",
+        "paid_usd": 0.0,
+        "pending_usd": 0.0,
+        "planned_usd": 300.0
+      },
+      {
+        "approved_unpaid_usd": 0.0,
+        "category": "dissemination",
+        "paid_usd": 0.0,
+        "pending_usd": 0.0,
+        "planned_usd": 300.0
+      }
+    ],
+    "currency": "USD",
+    "data_kind": "planning",
+    "ledger_rows": 0,
+    "notes": [
+      "New planning scenario, not the original proposal's line-item budget.",
+      "The ledger is user-maintained; zero recorded spending does not establish the current grant balance.",
+      "Every expense requires CRI pre-approval; this program cannot approve or pay expenses.",
+      "Historical AY26 award conditions must be reconfirmed for a later funding period."
+    ],
+    "planned_usd": 5000.0,
+    "recorded_approved_unpaid_usd": 0.0,
+    "recorded_paid_usd": 0.0,
+    "recorded_pending_usd": 0.0,
+    "schema_version": 1,
+    "unallocated_plan_usd": 0.0
+  },
+  "data_kind": "synthetic",
+  "generated_at": "2026-12-02T10:02:58.616491+00:00",
+  "pods": [
+    {
+      "description": "Evaluate scripted and extractive answers on a fictional campus knowledge base.",
+      "id": "llm-evaluation",
+      "question": "How do answer accuracy, abstention, and source support differ between two local QA baselines?",
+      "title": "Grounded answer evaluation"
+    },
+    {
+      "description": "Rank synthetic documents and evaluate relevance with MRR and recall@3.",
+      "id": "retrieval",
+      "question": "How does BM25 compare with token overlap on a small, fully inspectable corpus?",
+      "title": "Evidence retrieval"
+    },
+    {
+      "description": "Fit nearest-centroid models on separate training data and compare held-out predictions.",
+      "id": "multimodal",
+      "question": "Does combining text with simulated visual measurements improve this synthetic classifier?",
+      "title": "Synthetic feature fusion"
+    },
+    {
+      "description": "Analyze completion, errors, time, order, and paired changes from synthetic task logs.",
+      "id": "hci",
+      "question": "What do paired task-completion summaries reveal in a simulated interface comparison?",
+      "title": "Usability measurement"
+    },
+    {
+      "description": "Validate, normalize, and deduplicate a synthetic sensor table with a complete audit trail.",
+      "id": "data-curation",
+      "question": "Which quality defects are removed by explicit, logged validation rules?",
+      "title": "Auditable data curation"
+    },
+    {
+      "description": "Analyze a synthetic six-pod cohort, missing responses, activity, and reviewer agreement.",
+      "id": "engagement",
+      "question": "How can a small cohort report participation and paired surveys without overstating evidence?",
+      "title": "Virtual research engagement"
+    }
+  ],
+  "project": {
+    "byline": "Dom the Developer",
+    "name": "NU AI Foundry",
+    "repository": "https://github.com/DomTheDeveloper/lab-in-a-box",
+    "version": "1.0.0"
+  },
+  "runs": [
+    {
+      "analysis": {
+        "complete_case_count": 22,
+        "mean_pod_belonging_change": 0.2916666666666667,
+        "mean_pod_confidence_change": 0.5972222222222222,
+        "missing_post_count": 2,
+        "pod_changes": [
+          {
+            "belonging_change": 0.25,
+            "confidence_change": 0.25,
+            "paired_count": 4,
+            "pod_id": "SYN-POD-01"
+          },
+          {
+            "belonging_change": -0.6666666666666666,
+            "confidence_change": 0.3333333333333333,
+            "paired_count": 3,
+            "pod_id": "SYN-POD-02"
+          },
+          {
+            "belonging_change": 0.5,
+            "confidence_change": 0.25,
+            "paired_count": 4,
+            "pod_id": "SYN-POD-03"
+          },
+          {
+            "belonging_change": 0.25,
+            "confidence_change": 1,
+            "paired_count": 4,
+            "pod_id": "SYN-POD-04"
+          },
+          {
+            "belonging_change": 0.6666666666666666,
+            "confidence_change": 1,
+            "paired_count": 3,
+            "pod_id": "SYN-POD-05"
+          },
+          {
+            "belonging_change": 0.75,
+            "confidence_change": 0.75,
+            "paired_count": 4,
+            "pod_id": "SYN-POD-06"
+          }
+        ],
+        "rater_agreement": 0.5555555555555556,
+        "rater_kappa": 0.40495867768595045
+      },
+      "created_at": "2026-12-02T10:02:58.545543+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "bec3834a2a1f3e51be70be5e4c611a086396d0c70fbc8e30ffa6542b9780ed9d",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "All participants, activity, surveys, and ratings are synthetic; no student study has been conducted by this program.",
+        "Survey scores use unvalidated teaching items and are descriptive ordinal summaries.",
+        "Pre/post surveys use the same 22 complete pairs; activity uses the full cohort of 24. Missing post responses are not imputed.",
+        "Six pods provide feasibility information, not a powered efficacy trial. No student-level significance test or causal claim is made.",
+        "Unweighted kappa is a reference agreement measure; the demonstration's ordinal ratings may warrant a prespecified weighted measure in real research."
+      ],
+      "method": "Complete-case descriptive surveys, all-cohort weekly activity, equal-weight pod changes, and two-reviewer agreement.",
+      "models": [
+        {
+          "id": "pre",
+          "label": "Baseline / week one",
+          "metrics": {
+            "active_participation_rate": 0.75,
+            "api_cost_usd": 0.0,
+            "belonging_mean": 2.727272727272727,
+            "cohort_count": 24,
+            "confidence_mean": 2.409090909090909,
+            "external_api_calls": 0,
+            "mean_contributions": 2.0416666666666665,
+            "mean_peer_reviews": 1.1666666666666667,
+            "meeting_attendance_rate": 0.75,
+            "paired_respondents": 22
+          }
+        },
+        {
+          "id": "post",
+          "label": "Follow-up / week eight",
+          "metrics": {
+            "active_participation_rate": 0.75,
+            "api_cost_usd": 0.0,
+            "belonging_mean": 3.0454545454545454,
+            "cohort_count": 24,
+            "confidence_mean": 3,
+            "external_api_calls": 0,
+            "mean_contributions": 1.9583333333333333,
+            "mean_peer_reviews": 0.75,
+            "meeting_attendance_rate": 0.6666666666666666,
+            "paired_respondents": 22
+          }
+        }
+      ],
+      "pod_id": "engagement",
+      "question": "How can a small cohort report participation and paired surveys without overstating evidence?",
+      "result_sha256": "415d4b280328a0e81fbe0ed6da3c28ba41519ab6145f3a861617bcc8bef0c778",
+      "run_id": "7de8373bd91096985010",
+      "runtime_ms": 0.904844,
+      "sample_size": 24,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Virtual research engagement",
+      "version": "1.0.0"
+    },
+    {
+      "artifacts": {
+        "audit_log": [
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-018",
+            "source_row": 0
+          },
+          {
+            "action": "drop",
+            "reason": "invalid_category",
+            "sample_id": "SYN-SENSOR-007",
+            "source_row": 1
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-045",
+            "source_row": 2
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-012",
+            "source_row": 3
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-027",
+            "source_row": 4
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-004",
+            "source_row": 5
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-057",
+            "source_row": 6
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-040",
+            "source_row": 7
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-041",
+            "source_row": 8
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-039",
+            "source_row": 9
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-033",
+            "source_row": 10
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-011",
+            "source_row": 11
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-001",
+            "source_row": 12
+          },
+          {
+            "action": "drop",
+            "reason": "temperature_out_of_range",
+            "sample_id": "SYN-SENSOR-023",
+            "source_row": 13
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-047",
+            "source_row": 14
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-033",
+            "source_row": 15
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-034",
+            "source_row": 16
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-019",
+            "source_row": 17
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-013",
+            "source_row": 18
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-031",
+            "source_row": 19
+          },
+          {
+            "action": "drop",
+            "reason": "invalid_category",
+            "sample_id": "SYN-SENSOR-020",
+            "source_row": 20
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-051",
+            "source_row": 21
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-022",
+            "source_row": 22
+          },
+          {
+            "action": "drop",
+            "reason": "temperature_out_of_range",
+            "sample_id": "SYN-SENSOR-006",
+            "source_row": 23
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-060",
+            "source_row": 24
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-056",
+            "source_row": 25
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-004",
+            "source_row": 26
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-054",
+            "source_row": 27
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-002",
+            "source_row": 28
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-025",
+            "source_row": 29
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-001",
+            "source_row": 30
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-049",
+            "source_row": 31
+          },
+          {
+            "action": "normalize",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-043",
+            "source_row": 32
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-011",
+            "source_row": 33
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-024",
+            "source_row": 34
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-048",
+            "source_row": 35
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-028",
+            "source_row": 36
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-038",
+            "source_row": 37
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-044",
+            "source_row": 38
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-035",
+            "source_row": 39
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-036",
+            "source_row": 40
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-016",
+            "source_row": 41
+          },
+          {
+            "action": "drop",
+            "reason": "missing_or_invalid_temperature",
+            "sample_id": "SYN-SENSOR-009",
+            "source_row": 42
+          },
+          {
+            "action": "drop",
+            "reason": "missing_or_invalid_temperature",
+            "sample_id": "SYN-SENSOR-017",
+            "source_row": 43
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-010",
+            "source_row": 44
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-030",
+            "source_row": 45
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-050",
+            "source_row": 46
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-058",
+            "source_row": 47
+          },
+          {
+            "action": "normalize",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-032",
+            "source_row": 48
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-026",
+            "source_row": 49
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-055",
+            "source_row": 50
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-059",
+            "source_row": 51
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-046",
+            "source_row": 52
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-037",
+            "source_row": 53
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-014",
+            "source_row": 54
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-005",
+            "source_row": 55
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-018",
+            "source_row": 56
+          },
+          {
+            "action": "drop",
+            "reason": "duplicate_sample_id",
+            "sample_id": "SYN-SENSOR-026",
+            "source_row": 57
+          },
+          {
+            "action": "normalize",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-021",
+            "source_row": 58
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-052",
+            "source_row": 59
+          },
+          {
+            "action": "drop",
+            "reason": "missing_or_invalid_temperature",
+            "sample_id": "SYN-SENSOR-003",
+            "source_row": 60
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-053",
+            "source_row": 61
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-015",
+            "source_row": 62
+          },
+          {
+            "action": "normalize",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-008",
+            "source_row": 63
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-042",
+            "source_row": 64
+          },
+          {
+            "action": "retain",
+            "reason": "valid",
+            "sample_id": "SYN-SENSOR-029",
+            "source_row": 65
+          }
+        ],
+        "cleaned_records": [
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-018",
+            "temperature_c": 23.91
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-045",
+            "temperature_c": 10.15
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-012",
+            "temperature_c": 21.64
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-027",
+            "temperature_c": 10.5
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-004",
+            "temperature_c": 14.03
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-057",
+            "temperature_c": 12.62
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-040",
+            "temperature_c": 23.59
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-041",
+            "temperature_c": 27.02
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-039",
+            "temperature_c": 31.27
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-033",
+            "temperature_c": 22.48
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-011",
+            "temperature_c": 13.9
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-001",
+            "temperature_c": 25.26
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-047",
+            "temperature_c": 10.73
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-034",
+            "temperature_c": 34.27
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-019",
+            "temperature_c": 29.85
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-013",
+            "temperature_c": 8.72
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-031",
+            "temperature_c": 29.79
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-051",
+            "temperature_c": 17.99
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-022",
+            "temperature_c": 26.85
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-060",
+            "temperature_c": 18.25
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-056",
+            "temperature_c": 24.45
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-054",
+            "temperature_c": 33.29
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-002",
+            "temperature_c": 8.68
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-025",
+            "temperature_c": 33.84
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-049",
+            "temperature_c": 25.16
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-043",
+            "temperature_c": 14.15
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-024",
+            "temperature_c": 12.2
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-048",
+            "temperature_c": 15.51
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-028",
+            "temperature_c": 10.61
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-038",
+            "temperature_c": 24.7
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-044",
+            "temperature_c": 15.81
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-035",
+            "temperature_c": 18.22
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-036",
+            "temperature_c": 22.91
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-016",
+            "temperature_c": 22.71
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-010",
+            "temperature_c": 8.8
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-030",
+            "temperature_c": 24.3
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-050",
+            "temperature_c": 17.85
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-058",
+            "temperature_c": 27.69
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-032",
+            "temperature_c": 27.7
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-026",
+            "temperature_c": 17.09
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-055",
+            "temperature_c": 25.5
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-059",
+            "temperature_c": 12.41
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-046",
+            "temperature_c": 14.29
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-037",
+            "temperature_c": 30.39
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-014",
+            "temperature_c": 13.37
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-005",
+            "temperature_c": 27.88
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-021",
+            "temperature_c": 29.76
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-052",
+            "temperature_c": 13.66
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-053",
+            "temperature_c": 15.21
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-015",
+            "temperature_c": 25.55
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-008",
+            "temperature_c": 10.35
+          },
+          {
+            "category": "warm",
+            "sample_id": "SYN-SENSOR-042",
+            "temperature_c": 9.24
+          },
+          {
+            "category": "cool",
+            "sample_id": "SYN-SENSOR-029",
+            "temperature_c": 30.88
+          }
+        ],
+        "rule_version": "1.0"
+      },
+      "created_at": "2026-12-02T10:02:58.541044+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "edd3ae51a3b7ea20b4ea86946a4040bea160c3fc99345561a6faca580e252da2",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "Validity is defined by these explicit fixture rules, not by real-world sensor truth.",
+        "Deleting invalid rows may introduce selection bias in actual data; inspect attrition before analysis.",
+        "Deduplication retains the first valid occurrence; conflicting real duplicates require a domain policy.",
+        "Quality improvements do not demonstrate improved downstream model accuracy."
+      ],
+      "method": "Validate IDs, normalize numeric strings, enforce bounds and category, then retain first valid row per ID; log every decision.",
+      "models": [
+        {
+          "id": "raw",
+          "label": "Raw synthetic records",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "completeness": 0.9848484848484849,
+            "duplicate_count": 6,
+            "external_api_calls": 0,
+            "retention_fraction": 1.0,
+            "row_count": 66,
+            "unique_fraction": 0.9090909090909091,
+            "valid_fraction": 0.8939393939393939
+          }
+        },
+        {
+          "id": "curated",
+          "label": "Validated and deduplicated records",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "completeness": 1.0,
+            "duplicate_count": 0,
+            "external_api_calls": 0,
+            "retention_fraction": 0.803030303030303,
+            "row_count": 53,
+            "unique_fraction": 1.0,
+            "valid_fraction": 1
+          }
+        }
+      ],
+      "pod_id": "data-curation",
+      "question": "Which quality defects are removed by explicit, logged validation rules?",
+      "result_sha256": "dac332f564e36e6fee77962a25f22aa04b27e282db3714bcc4703aa586aac471",
+      "run_id": "1b46189f74867e40f01f",
+      "runtime_ms": 0.851083,
+      "sample_size": 66,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Auditable data curation",
+      "version": "1.0.0"
+    },
+    {
+      "created_at": "2026-12-02T10:02:58.537225+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "68a690e0df89ea0438f15b0447ff185ddd4a09f04c8027312246dc39fb39cdbd",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "All 24 participant identifiers and task observations are simulated.",
+        "The generator assumes a guided-interface advantage. This is not evidence that an actual interface improves usability.",
+        "Completion time includes unsuccessful attempts; inspect completion rates alongside time.",
+        "The bootstrap interval demonstrates a calculation under independent simulated pairs, not a completed human-subject study."
+      ],
+      "method": "Paired synthetic task trials, alternating order; summarize all trials including incomplete attempts.",
+      "models": [
+        {
+          "id": "baseline",
+          "label": "Baseline interface",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "completion_rate": 0.6666666666666666,
+            "external_api_calls": 0,
+            "mean_errors": 2.2916666666666665,
+            "mean_seconds": 102.89583333333333,
+            "median_seconds": 104.795,
+            "trial_count": 24
+          }
+        },
+        {
+          "id": "guided",
+          "label": "Guided interface",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "completion_rate": 0.875,
+            "external_api_calls": 0,
+            "mean_errors": 0.9166666666666666,
+            "mean_seconds": 78.13875,
+            "median_seconds": 79.405,
+            "trial_count": 24
+          }
+        }
+      ],
+      "paired_time_comparison": {
+        "bootstrap_resamples": 2000,
+        "ci_high": -16.994572916666673,
+        "ci_low": -32.403937500000005,
+        "confidence": 0.95,
+        "mean_after": 78.13875,
+        "mean_before": 102.89583333333333,
+        "mean_change": -24.757083333333334,
+        "median_change": -22.615000000000002,
+        "n": 24,
+        "sd_change": 19.56851674616468,
+        "standardized_change": -1.265148690341366
+      },
+      "pod_id": "hci",
+      "question": "What do paired task-completion summaries reveal in a simulated interface comparison?",
+      "result_sha256": "bbe4e4d79deb65707348d12b817b769a8abd00d11e48ec107ee38f67fc1f9f70",
+      "run_id": "43f99b8c73591cc75697",
+      "runtime_ms": 46.972924,
+      "sample_size": 24,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Usability measurement",
+      "version": "1.0.0"
+    },
+    {
+      "created_at": "2026-12-02T10:02:58.484290+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "1d3057aa7b4cc2cd076fa744036e5b91fd8cb8e8570b71fd840f45f8214dd870",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "Visual features are generated numbers, not measurements from real images.",
+        "The data generator deliberately gives both modalities information; gains reflect its assumptions.",
+        "A single synthetic train/test split cannot establish generalization or real-world multimodal performance."
+      ],
+      "method": "Nearest-centroid supervised classification. Vocabulary and numeric scaling are fitted on training rows only.",
+      "models": [
+        {
+          "fitted_parameters": {
+            "centroids": {
+              "townscape": [
+                0.05773502691896258,
+                0.327165152540788,
+                0.03849001794597506,
+                0.15396007178390023,
+                0.5773502691896258,
+                0.0,
+                0.01924500897298753,
+                0.21169509870286282,
+                0.03849001794597506,
+                0.03849001794597506,
+                0.1924500897298753,
+                0.05773502691896258,
+                0.01924500897298753
+              ],
+              "waterfront": [
+                0.2886751345948129,
+                0.01924500897298753,
+                0.07698003589195011,
+                0.03849001794597506,
+                0.5773502691896258,
+                0.07698003589195011,
+                0.11547005383792516,
+                0.03849001794597506,
+                0.05773502691896258,
+                0.05773502691896258,
+                0.01924500897298753,
+                0.25018511664883786,
+                0.11547005383792516
+              ],
+              "woodland": [
+                0.03849001794597506,
+                0.05773502691896258,
+                0.17320508075688776,
+                0.07698003589195011,
+                0.5773502691896258,
+                0.23094010767585033,
+                0.03849001794597506,
+                0.09622504486493764,
+                0.15396007178390023,
+                0.17320508075688776,
+                0.0,
+                0.05773502691896258,
+                0.05773502691896258
+              ]
+            },
+            "training_ids": [
+              "SYN-MM-train-003",
+              "SYN-MM-train-078",
+              "SYN-MM-train-023",
+              "SYN-MM-train-056",
+              "SYN-MM-train-052",
+              "SYN-MM-train-066",
+              "SYN-MM-train-005",
+              "SYN-MM-train-008",
+              "SYN-MM-train-071",
+              "SYN-MM-train-060",
+              "SYN-MM-train-064",
+              "SYN-MM-train-085",
+              "SYN-MM-train-090",
+              "SYN-MM-train-080",
+              "SYN-MM-train-068",
+              "SYN-MM-train-017",
+              "SYN-MM-train-043",
+              "SYN-MM-train-057",
+              "SYN-MM-train-067",
+              "SYN-MM-train-050",
+              "SYN-MM-train-059",
+              "SYN-MM-train-025",
+              "SYN-MM-train-036",
+              "SYN-MM-train-062",
+              "SYN-MM-train-033",
+              "SYN-MM-train-001",
+              "SYN-MM-train-011",
+              "SYN-MM-train-013",
+              "SYN-MM-train-022",
+              "SYN-MM-train-020",
+              "SYN-MM-train-019",
+              "SYN-MM-train-082",
+              "SYN-MM-train-037",
+              "SYN-MM-train-029",
+              "SYN-MM-train-086",
+              "SYN-MM-train-072",
+              "SYN-MM-train-083",
+              "SYN-MM-train-089",
+              "SYN-MM-train-061",
+              "SYN-MM-train-038",
+              "SYN-MM-train-081",
+              "SYN-MM-train-063",
+              "SYN-MM-train-031",
+              "SYN-MM-train-035",
+              "SYN-MM-train-084",
+              "SYN-MM-train-018",
+              "SYN-MM-train-042",
+              "SYN-MM-train-034",
+              "SYN-MM-train-047",
+              "SYN-MM-train-012",
+              "SYN-MM-train-058",
+              "SYN-MM-train-079",
+              "SYN-MM-train-046",
+              "SYN-MM-train-030",
+              "SYN-MM-train-054",
+              "SYN-MM-train-041",
+              "SYN-MM-train-024",
+              "SYN-MM-train-028",
+              "SYN-MM-train-007",
+              "SYN-MM-train-077",
+              "SYN-MM-train-053",
+              "SYN-MM-train-027",
+              "SYN-MM-train-070",
+              "SYN-MM-train-002",
+              "SYN-MM-train-044",
+              "SYN-MM-train-065",
+              "SYN-MM-train-009",
+              "SYN-MM-train-048",
+              "SYN-MM-train-055",
+              "SYN-MM-train-069",
+              "SYN-MM-train-045",
+              "SYN-MM-train-006",
+              "SYN-MM-train-073",
+              "SYN-MM-train-016",
+              "SYN-MM-train-039",
+              "SYN-MM-train-087",
+              "SYN-MM-train-032",
+              "SYN-MM-train-076",
+              "SYN-MM-train-010",
+              "SYN-MM-train-026",
+              "SYN-MM-train-051",
+              "SYN-MM-train-049",
+              "SYN-MM-train-074",
+              "SYN-MM-train-088",
+              "SYN-MM-train-004",
+              "SYN-MM-train-075",
+              "SYN-MM-train-014",
+              "SYN-MM-train-040",
+              "SYN-MM-train-021",
+              "SYN-MM-train-015"
+            ],
+            "visual_means": [
+              0.435106,
+              0.464878,
+              0.4588256666666667
+            ],
+            "visual_scales": [
+              0.28777954627264407,
+              0.28673013493217314,
+              0.28038336854326196
+            ],
+            "vocabulary": [
+              "boat",
+              "building",
+              "leaves",
+              "road",
+              "scene",
+              "shade",
+              "shore",
+              "traffic",
+              "trail",
+              "trees",
+              "wall",
+              "waves",
+              "wet"
+            ]
+          },
+          "id": "text",
+          "label": "Text-only nearest centroid",
+          "metrics": {
+            "accuracy": 0.7555555555555555,
+            "api_cost_usd": 0.0,
+            "external_api_calls": 0,
+            "macro_f1": 0.7555555555555555,
+            "macro_precision": 0.7555555555555555,
+            "macro_recall": 0.7555555555555555,
+            "sample_count": 45,
+            "test_count": 45,
+            "training_count": 90
+          }
+        },
+        {
+          "fitted_parameters": {
+            "centroids": {
+              "townscape": [
+                -0.24459416445908186,
+                -0.18795236220886047,
+                0.4368649663395521
+              ],
+              "waterfront": [
+                -0.2650750378373558,
+                0.5028312476000734,
+                -0.33438058755150096
+              ],
+              "woodland": [
+                0.5096692022964378,
+                -0.31487888539121295,
+                -0.10248437878805121
+              ]
+            },
+            "training_ids": [
+              "SYN-MM-train-003",
+              "SYN-MM-train-078",
+              "SYN-MM-train-023",
+              "SYN-MM-train-056",
+              "SYN-MM-train-052",
+              "SYN-MM-train-066",
+              "SYN-MM-train-005",
+              "SYN-MM-train-008",
+              "SYN-MM-train-071",
+              "SYN-MM-train-060",
+              "SYN-MM-train-064",
+              "SYN-MM-train-085",
+              "SYN-MM-train-090",
+              "SYN-MM-train-080",
+              "SYN-MM-train-068",
+              "SYN-MM-train-017",
+              "SYN-MM-train-043",
+              "SYN-MM-train-057",
+              "SYN-MM-train-067",
+              "SYN-MM-train-050",
+              "SYN-MM-train-059",
+              "SYN-MM-train-025",
+              "SYN-MM-train-036",
+              "SYN-MM-train-062",
+              "SYN-MM-train-033",
+              "SYN-MM-train-001",
+              "SYN-MM-train-011",
+              "SYN-MM-train-013",
+              "SYN-MM-train-022",
+              "SYN-MM-train-020",
+              "SYN-MM-train-019",
+              "SYN-MM-train-082",
+              "SYN-MM-train-037",
+              "SYN-MM-train-029",
+              "SYN-MM-train-086",
+              "SYN-MM-train-072",
+              "SYN-MM-train-083",
+              "SYN-MM-train-089",
+              "SYN-MM-train-061",
+              "SYN-MM-train-038",
+              "SYN-MM-train-081",
+              "SYN-MM-train-063",
+              "SYN-MM-train-031",
+              "SYN-MM-train-035",
+              "SYN-MM-train-084",
+              "SYN-MM-train-018",
+              "SYN-MM-train-042",
+              "SYN-MM-train-034",
+              "SYN-MM-train-047",
+              "SYN-MM-train-012",
+              "SYN-MM-train-058",
+              "SYN-MM-train-079",
+              "SYN-MM-train-046",
+              "SYN-MM-train-030",
+              "SYN-MM-train-054",
+              "SYN-MM-train-041",
+              "SYN-MM-train-024",
+              "SYN-MM-train-028",
+              "SYN-MM-train-007",
+              "SYN-MM-train-077",
+              "SYN-MM-train-053",
+              "SYN-MM-train-027",
+              "SYN-MM-train-070",
+              "SYN-MM-train-002",
+              "SYN-MM-train-044",
+              "SYN-MM-train-065",
+              "SYN-MM-train-009",
+              "SYN-MM-train-048",
+              "SYN-MM-train-055",
+              "SYN-MM-train-069",
+              "SYN-MM-train-045",
+              "SYN-MM-train-006",
+              "SYN-MM-train-073",
+              "SYN-MM-train-016",
+              "SYN-MM-train-039",
+              "SYN-MM-train-087",
+              "SYN-MM-train-032",
+              "SYN-MM-train-076",
+              "SYN-MM-train-010",
+              "SYN-MM-train-026",
+              "SYN-MM-train-051",
+              "SYN-MM-train-049",
+              "SYN-MM-train-074",
+              "SYN-MM-train-088",
+              "SYN-MM-train-004",
+              "SYN-MM-train-075",
+              "SYN-MM-train-014",
+              "SYN-MM-train-040",
+              "SYN-MM-train-021",
+              "SYN-MM-train-015"
+            ],
+            "visual_means": [
+              0.435106,
+              0.464878,
+              0.4588256666666667
+            ],
+            "visual_scales": [
+              0.28777954627264407,
+              0.28673013493217314,
+              0.28038336854326196
+            ],
+            "vocabulary": [
+              "boat",
+              "building",
+              "leaves",
+              "road",
+              "scene",
+              "shade",
+              "shore",
+              "traffic",
+              "trail",
+              "trees",
+              "wall",
+              "waves",
+              "wet"
+            ]
+          },
+          "id": "visual",
+          "label": "Simulated visual nearest centroid",
+          "metrics": {
+            "accuracy": 0.8444444444444444,
+            "api_cost_usd": 0.0,
+            "external_api_calls": 0,
+            "macro_f1": 0.8398818020183808,
+            "macro_precision": 0.8504594820384295,
+            "macro_recall": 0.8444444444444444,
+            "sample_count": 45,
+            "test_count": 45,
+            "training_count": 90
+          }
+        },
+        {
+          "fitted_parameters": {
+            "centroids": {
+              "townscape": [
+                0.05773502691896258,
+                0.327165152540788,
+                0.03849001794597506,
+                0.15396007178390023,
+                0.5773502691896258,
+                0.0,
+                0.01924500897298753,
+                0.21169509870286282,
+                0.03849001794597506,
+                0.03849001794597506,
+                0.1924500897298753,
+                0.05773502691896258,
+                0.01924500897298753,
+                -0.24459416445908186,
+                -0.18795236220886047,
+                0.4368649663395521
+              ],
+              "waterfront": [
+                0.2886751345948129,
+                0.01924500897298753,
+                0.07698003589195011,
+                0.03849001794597506,
+                0.5773502691896258,
+                0.07698003589195011,
+                0.11547005383792516,
+                0.03849001794597506,
+                0.05773502691896258,
+                0.05773502691896258,
+                0.01924500897298753,
+                0.25018511664883786,
+                0.11547005383792516,
+                -0.2650750378373558,
+                0.5028312476000734,
+                -0.33438058755150096
+              ],
+              "woodland": [
+                0.03849001794597506,
+                0.05773502691896258,
+                0.17320508075688776,
+                0.07698003589195011,
+                0.5773502691896258,
+                0.23094010767585033,
+                0.03849001794597506,
+                0.09622504486493764,
+                0.15396007178390023,
+                0.17320508075688776,
+                0.0,
+                0.05773502691896258,
+                0.05773502691896258,
+                0.5096692022964378,
+                -0.31487888539121295,
+                -0.10248437878805121
+              ]
+            },
+            "training_ids": [
+              "SYN-MM-train-003",
+              "SYN-MM-train-078",
+              "SYN-MM-train-023",
+              "SYN-MM-train-056",
+              "SYN-MM-train-052",
+              "SYN-MM-train-066",
+              "SYN-MM-train-005",
+              "SYN-MM-train-008",
+              "SYN-MM-train-071",
+              "SYN-MM-train-060",
+              "SYN-MM-train-064",
+              "SYN-MM-train-085",
+              "SYN-MM-train-090",
+              "SYN-MM-train-080",
+              "SYN-MM-train-068",
+              "SYN-MM-train-017",
+              "SYN-MM-train-043",
+              "SYN-MM-train-057",
+              "SYN-MM-train-067",
+              "SYN-MM-train-050",
+              "SYN-MM-train-059",
+              "SYN-MM-train-025",
+              "SYN-MM-train-036",
+              "SYN-MM-train-062",
+              "SYN-MM-train-033",
+              "SYN-MM-train-001",
+              "SYN-MM-train-011",
+              "SYN-MM-train-013",
+              "SYN-MM-train-022",
+              "SYN-MM-train-020",
+              "SYN-MM-train-019",
+              "SYN-MM-train-082",
+              "SYN-MM-train-037",
+              "SYN-MM-train-029",
+              "SYN-MM-train-086",
+              "SYN-MM-train-072",
+              "SYN-MM-train-083",
+              "SYN-MM-train-089",
+              "SYN-MM-train-061",
+              "SYN-MM-train-038",
+              "SYN-MM-train-081",
+              "SYN-MM-train-063",
+              "SYN-MM-train-031",
+              "SYN-MM-train-035",
+              "SYN-MM-train-084",
+              "SYN-MM-train-018",
+              "SYN-MM-train-042",
+              "SYN-MM-train-034",
+              "SYN-MM-train-047",
+              "SYN-MM-train-012",
+              "SYN-MM-train-058",
+              "SYN-MM-train-079",
+              "SYN-MM-train-046",
+              "SYN-MM-train-030",
+              "SYN-MM-train-054",
+              "SYN-MM-train-041",
+              "SYN-MM-train-024",
+              "SYN-MM-train-028",
+              "SYN-MM-train-007",
+              "SYN-MM-train-077",
+              "SYN-MM-train-053",
+              "SYN-MM-train-027",
+              "SYN-MM-train-070",
+              "SYN-MM-train-002",
+              "SYN-MM-train-044",
+              "SYN-MM-train-065",
+              "SYN-MM-train-009",
+              "SYN-MM-train-048",
+              "SYN-MM-train-055",
+              "SYN-MM-train-069",
+              "SYN-MM-train-045",
+              "SYN-MM-train-006",
+              "SYN-MM-train-073",
+              "SYN-MM-train-016",
+              "SYN-MM-train-039",
+              "SYN-MM-train-087",
+              "SYN-MM-train-032",
+              "SYN-MM-train-076",
+              "SYN-MM-train-010",
+              "SYN-MM-train-026",
+              "SYN-MM-train-051",
+              "SYN-MM-train-049",
+              "SYN-MM-train-074",
+              "SYN-MM-train-088",
+              "SYN-MM-train-004",
+              "SYN-MM-train-075",
+              "SYN-MM-train-014",
+              "SYN-MM-train-040",
+              "SYN-MM-train-021",
+              "SYN-MM-train-015"
+            ],
+            "visual_means": [
+              0.435106,
+              0.464878,
+              0.4588256666666667
+            ],
+            "visual_scales": [
+              0.28777954627264407,
+              0.28673013493217314,
+              0.28038336854326196
+            ],
+            "vocabulary": [
+              "boat",
+              "building",
+              "leaves",
+              "road",
+              "scene",
+              "shade",
+              "shore",
+              "traffic",
+              "trail",
+              "trees",
+              "wall",
+              "waves",
+              "wet"
+            ]
+          },
+          "id": "fusion",
+          "label": "Text + simulated visual fusion",
+          "metrics": {
+            "accuracy": 0.8666666666666667,
+            "api_cost_usd": 0.0,
+            "external_api_calls": 0,
+            "macro_f1": 0.8648809523809524,
+            "macro_precision": 0.8684766214177979,
+            "macro_recall": 0.8666666666666667,
+            "sample_count": 45,
+            "test_count": 45,
+            "training_count": 90
+          }
+        }
+      ],
+      "pod_id": "multimodal",
+      "question": "Does combining text with simulated visual measurements improve this synthetic classifier?",
+      "result_sha256": "042c156f4daad0573861d86d68e420bceb0b4088749c2219df573b783ba9c838",
+      "run_id": "b2f1f996dc91d9db84c8",
+      "runtime_ms": 6.467001,
+      "sample_size": 45,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Synthetic feature fusion",
+      "version": "1.0.0"
+    },
+    {
+      "created_at": "2026-12-02T10:02:58.474512+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "92ec82ead14ad57b6d0e16d9b68a3f4595c9a24800f68218de53655bf8839c3f",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "Relevance labels and documents are hand-authored synthetic fixtures.",
+        "The small lexical corpus cannot establish performance on semantic or real university search.",
+        "Parameters are fixed in advance; no test-query tuning or pretrained embeddings are used."
+      ],
+      "method": "Whitespace-independent tokenization, unique-token overlap, and BM25 (k1=1.5, b=0.75).",
+      "models": [
+        {
+          "id": "overlap",
+          "label": "Token-overlap baseline",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "document_count": 14,
+            "external_api_calls": 0,
+            "mrr": 1.0,
+            "query_count": 14,
+            "recall_at_3": 1.0,
+            "top1_accuracy": 1
+          }
+        },
+        {
+          "id": "bm25",
+          "label": "BM25 baseline",
+          "metrics": {
+            "api_cost_usd": 0.0,
+            "document_count": 14,
+            "external_api_calls": 0,
+            "mrr": 1.0,
+            "query_count": 14,
+            "recall_at_3": 1.0,
+            "top1_accuracy": 1
+          }
+        }
+      ],
+      "pod_id": "retrieval",
+      "question": "How does BM25 compare with token overlap on a small, fully inspectable corpus?",
+      "result_sha256": "77712c2c20d5b52e3f7d981355df06c04763edfaced53c52b689f13264ae8fb0",
+      "run_id": "f7a862c5a8c0ca7b3f3e",
+      "runtime_ms": 0.865646,
+      "sample_size": 14,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Evidence retrieval",
+      "version": "1.0.0"
+    },
+    {
+      "created_at": "2026-12-02T10:02:58.470939+00:00",
+      "data_kind": "synthetic",
+      "dataset_digest": "d63d462f328655bffe5ee18d892307abc66238e6cd4cd96f4bff8a6d906b1f41",
+      "environment": {
+        "implementation": "CPython",
+        "platform": "linux",
+        "python": "3.12.16"
+      },
+      "limitations": [
+        "No LLM, pretrained model, API, or generated natural-language model response is used.",
+        "These fictional questions are a transparent harness fixture, not a realistic language benchmark.",
+        "Lexical overlap can answer an unanswerable question incorrectly; a citation alone does not prove relevance.",
+        "Exact matching treats paraphrases as different answers. Review error categories before interpreting accuracy."
+      ],
+      "method": "Topic matching versus lexical, source-linked extraction; exact answer evaluation.",
+      "models": [
+        {
+          "id": "scripted",
+          "label": "Topic-only scripted baseline",
+          "metrics": {
+            "abstention_recall": 0,
+            "accuracy": 0.5,
+            "answerable_accuracy": 0.75,
+            "api_cost_usd": 0.0,
+            "citation_coverage": 0,
+            "external_api_calls": 0,
+            "incorrect_answer_rate": 0.5,
+            "sample_count": 24
+          }
+        },
+        {
+          "id": "grounded",
+          "label": "Lexical extractive baseline",
+          "metrics": {
+            "abstention_recall": 0.75,
+            "accuracy": 0.8333333333333334,
+            "answerable_accuracy": 0.875,
+            "api_cost_usd": 0.0,
+            "citation_coverage": 1,
+            "external_api_calls": 0,
+            "incorrect_answer_rate": 0.125,
+            "sample_count": 24
+          }
+        }
+      ],
+      "pod_id": "llm-evaluation",
+      "question": "How do answer accuracy, abstention, and source support differ between two local QA baselines?",
+      "result_sha256": "396848fba1193d3f8c5ef7a749381c36b2ad72b131c363f7f58cfd5d98e88d13",
+      "run_id": "87fdf01a8ab8f741944a",
+      "runtime_ms": 0.532043,
+      "sample_size": 24,
+      "schema_version": 1,
+      "seed": 42,
+      "source_sha256": "167d3187b51c608293b16a6e788182993ba0846ecf95b73f6f22c62452bdc20f",
+      "title": "Grounded answer evaluation",
+      "version": "1.0.0"
+    }
+  ],
+  "schema_version": 1,
+  "study": {
+    "baseline_n": 24,
+    "data_kind": "synthetic",
+    "design": "Descriptive paired feasibility study; participants clustered in pods",
+    "followup_n": 24,
+    "input_sha256": "a91ed7411fdb6b4f7d58ce941bd90c2abd5fb48c835ed42c806e3b33c5721966",
+    "limitations": [
+      "Synthetic data tests the analysis pipeline; it is not evidence of student outcomes.",
+      "No control group or causal attribution; complete-case estimates may be biased by attrition.",
+      "Confidence and belonging are single study-specific ordinal items, not validated scales.",
+      "Pod-resampling percentile intervals are exploratory, especially with only six pods.",
+      "Small-cell suppression is a reporting safeguard, not a guarantee of anonymization."
+    ],
+    "marginal": {
+      "belonging": {
+        "post": {
+          "distribution": {
+            "1": 1,
+            "2": 3,
+            "3": 6,
+            "4": 5,
+            "5": 9
+          },
+          "distribution_suppressed": false,
+          "mean": 3.75,
+          "median": 4.0,
+          "n": 24,
+          "suppressed": false
+        },
+        "pre": {
+          "distribution": {
+            "1": 0,
+            "2": 5,
+            "3": 9,
+            "4": 10,
+            "5": 0
+          },
+          "distribution_suppressed": false,
+          "mean": 3.2083333333333335,
+          "median": 3.0,
+          "n": 24,
+          "suppressed": false
+        }
+      },
+      "confidence": {
+        "post": {
+          "distribution": {
+            "1": 2,
+            "2": 4,
+            "3": 8,
+            "4": 6,
+            "5": 4
+          },
+          "distribution_suppressed": false,
+          "mean": 3.25,
+          "median": 3.0,
+          "n": 24,
+          "suppressed": false
+        },
+        "pre": {
+          "distribution": {
+            "1": 0,
+            "2": 12,
+            "3": 5,
+            "4": 7,
+            "5": 0
+          },
+          "distribution_suppressed": false,
+          "mean": 2.7916666666666665,
+          "median": 2.5,
+          "n": 24,
+          "suppressed": false
+        }
+      },
+      "contributions": {
+        "post": {
+          "max": 10,
+          "mean": 4.875,
+          "median": 4.5,
+          "min": 1,
+          "n": 24,
+          "suppressed": false
+        },
+        "pre": {
+          "max": 4,
+          "mean": 2.2916666666666665,
+          "median": 2.0,
+          "min": 1,
+          "n": 24,
+          "suppressed": false
+        }
+      }
+    },
+    "minimum_cell_size": 5,
+    "missing_followup_n": 0,
+    "outcomes": {
+      "belonging": {
+        "bootstrap_samples": 2000,
+        "change_counts_suppressed": false,
+        "ci95_pod_bootstrap": [
+          0.08333333333333333,
+          0.9166666666666666
+        ],
+        "declined_n": 4,
+        "improved_n": 13,
+        "mean_change": 0.5416666666666666,
+        "median_change": 1.0,
+        "post_mean": 3.75,
+        "pre_mean": 3.2083333333333335,
+        "suppressed": false,
+        "unchanged_n": 7
+      },
+      "confidence": {
+        "bootstrap_samples": 2000,
+        "change_counts_suppressed": false,
+        "ci95_pod_bootstrap": [
+          0.20833333333333334,
+          0.7083333333333334
+        ],
+        "declined_n": 5,
+        "improved_n": 12,
+        "mean_change": 0.4583333333333333,
+        "median_change": 0.5,
+        "post_mean": 3.25,
+        "pre_mean": 2.7916666666666665,
+        "suppressed": false,
+        "unchanged_n": 7
+      },
+      "contributions": {
+        "bootstrap_samples": 2000,
+        "change_counts_suppressed": false,
+        "ci95_pod_bootstrap": [
+          1.5833333333333333,
+          3.5416666666666665
+        ],
+        "declined_n": 1,
+        "improved_n": 18,
+        "mean_change": 2.5833333333333335,
+        "median_change": 3.0,
+        "post_mean": 4.875,
+        "pre_mean": 2.2916666666666665,
+        "suppressed": false,
+        "unchanged_n": 5
+      }
+    },
+    "paired_n": 24,
+    "pod_count": 6,
+    "post_only_n": 0,
+    "retention_rate": 1.0,
+    "schema_version": 1,
+    "seed": 42
+  },
+  "validation": {
+    "checks": [
+      "SHA-256 artifact integrity",
+      "SQLite index coverage",
+      "synthetic data labels",
+      "finite JSON metrics"
+    ],
+    "errors": [],
+    "runs_checked": 6,
+    "valid": true
+  }
+}

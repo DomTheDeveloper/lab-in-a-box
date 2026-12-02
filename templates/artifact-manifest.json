@@ -1,0 +1,21 @@
+{
+  "template": true,
+  "status": "unfilled",
+  "artifact_id": null,
+  "version": null,
+  "public_maintainer": "Dom the Developer",
+  "software_commit": null,
+  "data_kind": null,
+  "files": [],
+  "permissions_review": {
+    "status": "not_recorded",
+    "private_record_reference": null
+  },
+  "reproduction": {
+    "status": "not_recorded",
+    "command": null,
+    "record_reference": null
+  },
+  "limitations": [],
+  "maintenance_owner": null
+}

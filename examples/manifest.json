@@ -1,0 +1,167 @@
+{
+  "data_kind": "synthetic",
+  "files": [
+    {
+      "path": "data/examples/engagement.csv",
+      "sha256": "a91ed7411fdb6b4f7d58ce941bd90c2abd5fb48c835ed42c806e3b33c5721966"
+    },
+    {
+      "path": "data/examples/predictions.csv",
+      "sha256": "ba26b4702f38af48a82b4c53a4f7b38cbb1df7e9346ae7e810a88288beca7f77"
+    },
+    {
+      "path": "data/examples/ratings.csv",
+      "sha256": "b0835038ae67224eb9de4ccf2f1649d6a598b54fa2167eee052fff66dad972e0"
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "b85cb73972e35aec75d2f4b5a5f1acfbbc6772bc875488f2538e1aa54bc9067a"
+    },
+    {
+      "path": "examples/budget-report.json",
+      "sha256": "d9093ef5adaa1371ddf00d81c522cdfcae0de2629312f6c3783dfd91cd4b624c"
+    },
+    {
+      "path": "examples/evaluation-memo.md",
+      "sha256": "b0aecbb09c0a3d3fb51deb03606f71fd6b41fc062c872e28ded53039c947aee8"
+    },
+    {
+      "path": "examples/prediction-report.json",
+      "sha256": "ba3873debfe227ab9aac25cf9ae9c59191ec4c6e7d7afa54758f0404adf36542"
+    },
+    {
+      "path": "examples/ratings-report.json",
+      "sha256": "2591f7c0023fa4d216363a34e1932758cd31d74012ac3071e8eb5171dab84e2b"
+    },
+    {
+      "path": "examples/runs/1b46189f74867e40f01f/dataset.json",
+      "sha256": "2c35d417fa8b97c84d4f5291707907c3f40b813be4946eb2c15b9d9dd7c2d742"
+    },
+    {
+      "path": "examples/runs/1b46189f74867e40f01f/manifest.json",
+      "sha256": "612b0367d889304c0f7fdece9ada1e5b333461a6ca38a945866ddfc6596c9162"
+    },
+    {
+      "path": "examples/runs/1b46189f74867e40f01f/predictions.csv",
+      "sha256": "6afce1044bf5e732b264693fd093024feb8c90b1147f9bb63c88ca6bbf7ac9ef"
+    },
+    {
+      "path": "examples/runs/1b46189f74867e40f01f/report.md",
+      "sha256": "45d677e2b6901987c57af2731785e55b5b13828f6cc660f05db3aae6d11a5e87"
+    },
+    {
+      "path": "examples/runs/1b46189f74867e40f01f/result.json",
+      "sha256": "b70582d0dff754993eac6d4017c12aebab88adbab22c4846ce804ac5c3a52532"
+    },
+    {
+      "path": "examples/runs/43f99b8c73591cc75697/dataset.json",
+      "sha256": "a627e251a8924edcfb0e7072505985d38fe0b402eb0a758bb75a7fdf7658bec6"
+    },
+    {
+      "path": "examples/runs/43f99b8c73591cc75697/manifest.json",
+      "sha256": "8a63b1c8ba693d8bbdd39c81830918ca590132c7487071d60ce26d90b911b804"
+    },
+    {
+      "path": "examples/runs/43f99b8c73591cc75697/predictions.csv",
+      "sha256": "24a99ce6263b6d7015c0fb3b7e4eb819d0fde1cc9ddb4f81915b874f529c1f38"
+    },
+    {
+      "path": "examples/runs/43f99b8c73591cc75697/report.md",
+      "sha256": "57a127d5d1a8a3e0e1f1b67e6787b29e9fa14e683eb2d481fc80d3a0f725483d"
+    },
+    {
+      "path": "examples/runs/43f99b8c73591cc75697/result.json",
+      "sha256": "f24da4d05d110eddd4bed3db6b5e486a95be2d2dd29e6e2496053cc331970b8c"
+    },
+    {
+      "path": "examples/runs/7de8373bd91096985010/dataset.json",
+      "sha256": "e4e9fdfc4bbfa7987ac08293ba3dbe587294fcbb7733144e6139ad1e361fdf8e"
+    },
+    {
+      "path": "examples/runs/7de8373bd91096985010/manifest.json",
+      "sha256": "737e160d5f321601a309005f8a8fc4a7301bf2a135c45e01a063a8622cd58aa6"
+    },
+    {
+      "path": "examples/runs/7de8373bd91096985010/predictions.csv",
+      "sha256": "0a6e56fae218b591a06b9b5c9bd0aca7d467d5953a25ccd56d33bf4e28db4d7e"
+    },
+    {
+      "path": "examples/runs/7de8373bd91096985010/report.md",
+      "sha256": "259f7354d52e42e0a94a5261e1f4752fcf2657072a96ebf1cea497ba83d5306d"
+    },
+    {
+      "path": "examples/runs/7de8373bd91096985010/result.json",
+      "sha256": "892e7b1152a1304ade92f844c8affb807865067bdabb7c8af1bda1348989496b"
+    },
+    {
+      "path": "examples/runs/87fdf01a8ab8f741944a/dataset.json",
+      "sha256": "6da7dd9541dd11ea21d9dd6542e2063e26b2ee8d88f5792b5717f4340df5101e"
+    },
+    {
+      "path": "examples/runs/87fdf01a8ab8f741944a/manifest.json",
+      "sha256": "394a6fcfcdfb2bcdd8ff6fecc7feb19e3b9bdf689b4f316b4a67309b860fd712"
+    },
+    {
+      "path": "examples/runs/87fdf01a8ab8f741944a/predictions.csv",
+      "sha256": "56fcd8615810db5cca085c2568009ed40e20c0ec9119cdbef266b5e40834d5d3"
+    },
+    {
+      "path": "examples/runs/87fdf01a8ab8f741944a/report.md",
+      "sha256": "58b58f15d411bfa65e7016735233ed472b863a27e6353c019480f48166300457"
+    },
+    {
+      "path": "examples/runs/87fdf01a8ab8f741944a/result.json",
+      "sha256": "f9aea05cdf9187162987ac08372ba49fe8afdd2a7ff8aff67b4801765db12aa8"
+    },
+    {
+      "path": "examples/runs/b2f1f996dc91d9db84c8/dataset.json",
+      "sha256": "4dd6a1aa972b1b0f395b773b91b8666ff611186d8bc37493b0f1816e882a2eb3"
+    },
+    {
+      "path": "examples/runs/b2f1f996dc91d9db84c8/manifest.json",
+      "sha256": "46595701bc8ded08c23f7db16ff782b2ec17ae24c10aa34ab7c070c3a7990918"
+    },
+    {
+      "path": "examples/runs/b2f1f996dc91d9db84c8/predictions.csv",
+      "sha256": "f883ec505278881638462c969c5edb64f925719fedc5588300f4971cb375e95e"
+    },
+    {
+      "path": "examples/runs/b2f1f996dc91d9db84c8/report.md",
+      "sha256": "df0dc3c3da0163430931026ec9c63bfb0d4544208d3431eda0856a2ca505ddce"
+    },
+    {
+      "path": "examples/runs/b2f1f996dc91d9db84c8/result.json",
+      "sha256": "a61ea9e60a2995a9f4a725626a93336a69db0bc19ead510126550935e702cf77"
+    },
+    {
+      "path": "examples/runs/f7a862c5a8c0ca7b3f3e/dataset.json",
+      "sha256": "1b77fad2707116d2ea324608fc3144999ade3e70b86f026ee5952d736f0c678f"
+    },
+    {
+      "path": "examples/runs/f7a862c5a8c0ca7b3f3e/manifest.json",
+      "sha256": "ddcdfe0df1eda26f8f406528d60f9e2f9e1fe752ad50c58feed9ada06cf1f509"
+    },
+    {
+      "path": "examples/runs/f7a862c5a8c0ca7b3f3e/predictions.csv",
+      "sha256": "ae9c093b0b22a354035b227636d750ea4a9c357cec02bc8d0eb5cfb20f496866"
+    },
+    {
+      "path": "examples/runs/f7a862c5a8c0ca7b3f3e/report.md",
+      "sha256": "be10692f550705ffb4c3ac3ac393dcb1c7bb352e9c4ea09a3f254272bb82a3aa"
+    },
+    {
+      "path": "examples/runs/f7a862c5a8c0ca7b3f3e/result.json",
+      "sha256": "c953e5f6dd9c9c025ac8330517cb9ae92a691800a957a4b5b38b376bb1514d12"
+    },
+    {
+      "path": "examples/study-report.json",
+      "sha256": "b66dd6864067c5f412bdfa6c8334157af515a6373eee48ad47b3aed862adca8d"
+    },
+    {
+      "path": "site/data.json",
+      "sha256": "a76591ea7d2a805c9c3e9d64d4961cb88dfe82cadbd316520f64e5beb002173e"
+    }
+  ],
+  "schema_version": 1,
+  "seed": 42
+}

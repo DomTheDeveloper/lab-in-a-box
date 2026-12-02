@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "award_ceiling_usd": "5000.00",
+  "status": "new-planning-scenario-not-approved",
+  "currency": "USD",
+  "allocations": [
+    {"category": "student_labor", "amount_usd": "3000.00", "rationale": "Illustrative 150 Student Worker hours at $20/hour; actual rates and appointments require approval."},
+    {"category": "compute", "amount_usd": "900.00", "rationale": "Capped future compute/API pilot; the included reference suite costs $0 in API calls."},
+    {"category": "accessibility", "amount_usd": "500.00", "rationale": "Captioning, accessible materials, and approved support services."},
+    {"category": "participant_incentives", "amount_usd": "300.00", "rationale": "Up to ten eligible $30 participation incentives, only if approved; no gift cards."},
+    {"category": "dissemination", "amount_usd": "300.00", "rationale": "Approved poster/showcase production and dissemination costs."}
+  ]
+}

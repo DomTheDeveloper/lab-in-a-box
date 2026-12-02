@@ -1,0 +1,1361 @@
+{
+  "feature_names": [
+    "green_fraction",
+    "blue_fraction",
+    "edge_density"
+  ],
+  "test": [
+    {
+      "id": "SYN-MM-test-033",
+      "label": "townscape",
+      "text": "traffic road scene",
+      "visual_features": [
+        0.29859,
+        0.54783,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-041",
+      "label": "townscape",
+      "text": "traffic wall scene",
+      "visual_features": [
+        0.48884,
+        0.16856,
+        0.57453
+      ]
+    },
+    {
+      "id": "SYN-MM-test-011",
+      "label": "woodland",
+      "text": "wet shore scene",
+      "visual_features": [
+        0.88922,
+        0.13037,
+        0.18428
+      ]
+    },
+    {
+      "id": "SYN-MM-test-023",
+      "label": "waterfront",
+      "text": "wet shore scene",
+      "visual_features": [
+        0.19129,
+        0.82176,
+        0.45137
+      ]
+    },
+    {
+      "id": "SYN-MM-test-042",
+      "label": "townscape",
+      "text": "trees trail scene",
+      "visual_features": [
+        0.68921,
+        0.0,
+        0.33319
+      ]
+    },
+    {
+      "id": "SYN-MM-test-013",
+      "label": "woodland",
+      "text": "boat wet scene",
+      "visual_features": [
+        0.87512,
+        0.32679,
+        0.26737
+      ]
+    },
+    {
+      "id": "SYN-MM-test-024",
+      "label": "waterfront",
+      "text": "wet boat scene",
+      "visual_features": [
+        0.4494,
+        0.82032,
+        0.34355
+      ]
+    },
+    {
+      "id": "SYN-MM-test-020",
+      "label": "waterfront",
+      "text": "road wall scene",
+      "visual_features": [
+        0.0,
+        0.76746,
+        0.67634
+      ]
+    },
+    {
+      "id": "SYN-MM-test-002",
+      "label": "woodland",
+      "text": "trail shade scene",
+      "visual_features": [
+        0.58676,
+        0.02762,
+        0.33042
+      ]
+    },
+    {
+      "id": "SYN-MM-test-021",
+      "label": "waterfront",
+      "text": "shade trail scene",
+      "visual_features": [
+        0.63045,
+        0.82086,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-007",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.90892,
+        0.03488,
+        0.61852
+      ]
+    },
+    {
+      "id": "SYN-MM-test-004",
+      "label": "woodland",
+      "text": "shore waves scene",
+      "visual_features": [
+        1.0,
+        0.22619,
+        0.2074
+      ]
+    },
+    {
+      "id": "SYN-MM-test-005",
+      "label": "woodland",
+      "text": "shade trees scene",
+      "visual_features": [
+        0.81982,
+        0.06533,
+        0.26934
+      ]
+    },
+    {
+      "id": "SYN-MM-test-039",
+      "label": "townscape",
+      "text": "wall road scene",
+      "visual_features": [
+        0.29753,
+        0.10715,
+        0.65173
+      ]
+    },
+    {
+      "id": "SYN-MM-test-008",
+      "label": "woodland",
+      "text": "trail leaves scene",
+      "visual_features": [
+        0.49513,
+        0.27124,
+        0.47141
+      ]
+    },
+    {
+      "id": "SYN-MM-test-009",
+      "label": "woodland",
+      "text": "road wall scene",
+      "visual_features": [
+        0.64357,
+        0.29501,
+        0.34526
+      ]
+    },
+    {
+      "id": "SYN-MM-test-014",
+      "label": "woodland",
+      "text": "trail leaves scene",
+      "visual_features": [
+        0.67506,
+        0.43371,
+        0.44029
+      ]
+    },
+    {
+      "id": "SYN-MM-test-028",
+      "label": "waterfront",
+      "text": "waves wet scene",
+      "visual_features": [
+        0.12688,
+        1.0,
+        0.26478
+      ]
+    },
+    {
+      "id": "SYN-MM-test-019",
+      "label": "waterfront",
+      "text": "boat wet scene",
+      "visual_features": [
+        0.0,
+        0.65598,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-045",
+      "label": "townscape",
+      "text": "wall road scene",
+      "visual_features": [
+        0.34902,
+        0.59719,
+        0.66716
+      ]
+    },
+    {
+      "id": "SYN-MM-test-027",
+      "label": "waterfront",
+      "text": "wet waves scene",
+      "visual_features": [
+        0.32716,
+        1.0,
+        0.55154
+      ]
+    },
+    {
+      "id": "SYN-MM-test-003",
+      "label": "woodland",
+      "text": "shade leaves scene",
+      "visual_features": [
+        0.7668,
+        0.62077,
+        0.24166
+      ]
+    },
+    {
+      "id": "SYN-MM-test-044",
+      "label": "townscape",
+      "text": "road wall scene",
+      "visual_features": [
+        0.42547,
+        0.31325,
+        0.80282
+      ]
+    },
+    {
+      "id": "SYN-MM-test-018",
+      "label": "waterfront",
+      "text": "boat shore scene",
+      "visual_features": [
+        0.61317,
+        0.98031,
+        0.5782
+      ]
+    },
+    {
+      "id": "SYN-MM-test-031",
+      "label": "townscape",
+      "text": "traffic building scene",
+      "visual_features": [
+        0.68126,
+        0.0,
+        0.74196
+      ]
+    },
+    {
+      "id": "SYN-MM-test-037",
+      "label": "townscape",
+      "text": "wet boat scene",
+      "visual_features": [
+        0.43179,
+        0.01358,
+        1.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-036",
+      "label": "townscape",
+      "text": "wall road scene",
+      "visual_features": [
+        0.31864,
+        0.23717,
+        0.97709
+      ]
+    },
+    {
+      "id": "SYN-MM-test-026",
+      "label": "waterfront",
+      "text": "waves wet scene",
+      "visual_features": [
+        0.2435,
+        0.38718,
+        0.28127
+      ]
+    },
+    {
+      "id": "SYN-MM-test-029",
+      "label": "waterfront",
+      "text": "shore wet scene",
+      "visual_features": [
+        0.0,
+        0.62446,
+        0.94362
+      ]
+    },
+    {
+      "id": "SYN-MM-test-001",
+      "label": "woodland",
+      "text": "leaves trail scene",
+      "visual_features": [
+        0.6466,
+        0.04836,
+        0.16315
+      ]
+    },
+    {
+      "id": "SYN-MM-test-022",
+      "label": "waterfront",
+      "text": "trail shade scene",
+      "visual_features": [
+        0.30422,
+        0.96854,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-034",
+      "label": "townscape",
+      "text": "building wall scene",
+      "visual_features": [
+        0.0,
+        0.13563,
+        0.67699
+      ]
+    },
+    {
+      "id": "SYN-MM-test-035",
+      "label": "townscape",
+      "text": "wall building scene",
+      "visual_features": [
+        0.78196,
+        0.15162,
+        0.906
+      ]
+    },
+    {
+      "id": "SYN-MM-test-017",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.37026,
+        0.78271,
+        0.17869
+      ]
+    },
+    {
+      "id": "SYN-MM-test-030",
+      "label": "waterfront",
+      "text": "road traffic scene",
+      "visual_features": [
+        0.65363,
+        0.85913,
+        0.07481
+      ]
+    },
+    {
+      "id": "SYN-MM-test-015",
+      "label": "woodland",
+      "text": "trail trees scene",
+      "visual_features": [
+        0.51117,
+        0.0,
+        0.47915
+      ]
+    },
+    {
+      "id": "SYN-MM-test-010",
+      "label": "woodland",
+      "text": "shade trees scene",
+      "visual_features": [
+        0.66211,
+        0.36043,
+        0.3954
+      ]
+    },
+    {
+      "id": "SYN-MM-test-038",
+      "label": "townscape",
+      "text": "traffic road scene",
+      "visual_features": [
+        0.84717,
+        0.5319,
+        0.54624
+      ]
+    },
+    {
+      "id": "SYN-MM-test-032",
+      "label": "townscape",
+      "text": "building road scene",
+      "visual_features": [
+        0.64359,
+        0.28039,
+        1.0
+      ]
+    },
+    {
+      "id": "SYN-MM-test-016",
+      "label": "waterfront",
+      "text": "shore wet scene",
+      "visual_features": [
+        0.0,
+        0.84863,
+        0.43309
+      ]
+    },
+    {
+      "id": "SYN-MM-test-043",
+      "label": "townscape",
+      "text": "trail trees scene",
+      "visual_features": [
+        0.36438,
+        0.0,
+        0.84686
+      ]
+    },
+    {
+      "id": "SYN-MM-test-025",
+      "label": "waterfront",
+      "text": "waves shore scene",
+      "visual_features": [
+        0.53611,
+        0.38375,
+        0.80421
+      ]
+    },
+    {
+      "id": "SYN-MM-test-040",
+      "label": "townscape",
+      "text": "traffic building scene",
+      "visual_features": [
+        0.22516,
+        0.17731,
+        0.56105
+      ]
+    },
+    {
+      "id": "SYN-MM-test-006",
+      "label": "woodland",
+      "text": "leaves trail scene",
+      "visual_features": [
+        0.87617,
+        0.3171,
+        0.42267
+      ]
+    },
+    {
+      "id": "SYN-MM-test-012",
+      "label": "woodland",
+      "text": "trees shade scene",
+      "visual_features": [
+        0.58589,
+        0.3463,
+        0.37279
+      ]
+    }
+  ],
+  "train": [
+    {
+      "id": "SYN-MM-train-003",
+      "label": "woodland",
+      "text": "trees shade scene",
+      "visual_features": [
+        0.82986,
+        0.5699,
+        0.23733
+      ]
+    },
+    {
+      "id": "SYN-MM-train-078",
+      "label": "townscape",
+      "text": "road wall scene",
+      "visual_features": [
+        0.16913,
+        0.48764,
+        0.92154
+      ]
+    },
+    {
+      "id": "SYN-MM-train-023",
+      "label": "woodland",
+      "text": "trail trees scene",
+      "visual_features": [
+        1.0,
+        0.19918,
+        0.648
+      ]
+    },
+    {
+      "id": "SYN-MM-train-056",
+      "label": "waterfront",
+      "text": "shade trees scene",
+      "visual_features": [
+        0.42821,
+        0.74671,
+        0.20835
+      ]
+    },
+    {
+      "id": "SYN-MM-train-052",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.15756,
+        0.85269,
+        0.22222
+      ]
+    },
+    {
+      "id": "SYN-MM-train-066",
+      "label": "townscape",
+      "text": "building traffic scene",
+      "visual_features": [
+        0.67148,
+        0.12774,
+        0.62694
+      ]
+    },
+    {
+      "id": "SYN-MM-train-005",
+      "label": "woodland",
+      "text": "shade trees scene",
+      "visual_features": [
+        0.81038,
+        0.29957,
+        0.58776
+      ]
+    },
+    {
+      "id": "SYN-MM-train-008",
+      "label": "woodland",
+      "text": "waves shore scene",
+      "visual_features": [
+        0.36925,
+        0.18036,
+        0.7358
+      ]
+    },
+    {
+      "id": "SYN-MM-train-071",
+      "label": "townscape",
+      "text": "trail leaves scene",
+      "visual_features": [
+        0.5772,
+        0.14387,
+        0.68332
+      ]
+    },
+    {
+      "id": "SYN-MM-train-060",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.06096,
+        0.11844,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-train-064",
+      "label": "townscape",
+      "text": "road traffic scene",
+      "visual_features": [
+        0.17989,
+        0.58101,
+        0.56226
+      ]
+    },
+    {
+      "id": "SYN-MM-train-085",
+      "label": "townscape",
+      "text": "building wall scene",
+      "visual_features": [
+        0.41749,
+        0.51943,
+        0.60654
+      ]
+    },
+    {
+      "id": "SYN-MM-train-090",
+      "label": "townscape",
+      "text": "traffic road scene",
+      "visual_features": [
+        0.27416,
+        0.0,
+        0.3484
+      ]
+    },
+    {
+      "id": "SYN-MM-train-080",
+      "label": "townscape",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.35828,
+        0.33093,
+        0.74782
+      ]
+    },
+    {
+      "id": "SYN-MM-train-068",
+      "label": "townscape",
+      "text": "building traffic scene",
+      "visual_features": [
+        0.11827,
+        0.0,
+        0.81658
+      ]
+    },
+    {
+      "id": "SYN-MM-train-017",
+      "label": "woodland",
+      "text": "road traffic scene",
+      "visual_features": [
+        0.65357,
+        0.0,
+        0.21599
+      ]
+    },
+    {
+      "id": "SYN-MM-train-043",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.57382,
+        0.73956,
+        0.21836
+      ]
+    },
+    {
+      "id": "SYN-MM-train-057",
+      "label": "waterfront",
+      "text": "building road scene",
+      "visual_features": [
+        0.34829,
+        0.47644,
+        0.17471
+      ]
+    },
+    {
+      "id": "SYN-MM-train-067",
+      "label": "townscape",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.05406,
+        0.4848,
+        0.57871
+      ]
+    },
+    {
+      "id": "SYN-MM-train-050",
+      "label": "waterfront",
+      "text": "wet boat scene",
+      "visual_features": [
+        0.7311,
+        0.63533,
+        0.02395
+      ]
+    },
+    {
+      "id": "SYN-MM-train-059",
+      "label": "waterfront",
+      "text": "traffic wall scene",
+      "visual_features": [
+        0.0,
+        0.69862,
+        0.43949
+      ]
+    },
+    {
+      "id": "SYN-MM-train-025",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.42374,
+        0.96532,
+        0.24837
+      ]
+    },
+    {
+      "id": "SYN-MM-train-036",
+      "label": "waterfront",
+      "text": "wet shore scene",
+      "visual_features": [
+        0.2886,
+        1.0,
+        0.13251
+      ]
+    },
+    {
+      "id": "SYN-MM-train-062",
+      "label": "townscape",
+      "text": "building wall scene",
+      "visual_features": [
+        0.16222,
+        0.59695,
+        0.80072
+      ]
+    },
+    {
+      "id": "SYN-MM-train-033",
+      "label": "waterfront",
+      "text": "boat shore scene",
+      "visual_features": [
+        0.24066,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-train-001",
+      "label": "woodland",
+      "text": "trees shade scene",
+      "visual_features": [
+        0.69328,
+        0.40848,
+        0.36938
+      ]
+    },
+    {
+      "id": "SYN-MM-train-011",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.53531,
+        0.60655,
+        0.81851
+      ]
+    },
+    {
+      "id": "SYN-MM-train-013",
+      "label": "woodland",
+      "text": "building traffic scene",
+      "visual_features": [
+        0.22117,
+        0.24241,
+        0.31691
+      ]
+    },
+    {
+      "id": "SYN-MM-train-022",
+      "label": "woodland",
+      "text": "trees trail scene",
+      "visual_features": [
+        0.40722,
+        0.65897,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-train-020",
+      "label": "woodland",
+      "text": "leaves trail scene",
+      "visual_features": [
+        1.0,
+        0.26347,
+        0.10209
+      ]
+    },
+    {
+      "id": "SYN-MM-train-019",
+      "label": "woodland",
+      "text": "building traffic scene",
+      "visual_features": [
+        1.0,
+        0.0,
+        0.29733
+      ]
+    },
+    {
+      "id": "SYN-MM-train-082",
+      "label": "townscape",
+      "text": "traffic building scene",
+      "visual_features": [
+        0.0,
+        0.11279,
+        0.75146
+      ]
+    },
+    {
+      "id": "SYN-MM-train-037",
+      "label": "waterfront",
+      "text": "wet waves scene",
+      "visual_features": [
+        0.30201,
+        0.87633,
+        0.68541
+      ]
+    },
+    {
+      "id": "SYN-MM-train-029",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        1.0,
+        0.11691,
+        0.0
+      ]
+    },
+    {
+      "id": "SYN-MM-train-086",
+      "label": "townscape",
+      "text": "wall building scene",
+      "visual_features": [
+        0.5737,
+        0.35572,
+        0.27678
+      ]
+    },
+    {
+      "id": "SYN-MM-train-072",
+      "label": "townscape",
+      "text": "building traffic scene",
+      "visual_features": [
+        0.10841,
+        0.15632,
+        0.2614
+      ]
+    },
+    {
+      "id": "SYN-MM-train-083",
+      "label": "townscape",
+      "text": "wall traffic scene",
+      "visual_features": [
+        0.47707,
+        0.58192,
+        0.96286
+      ]
+    },
+    {
+      "id": "SYN-MM-train-089",
+      "label": "townscape",
+      "text": "building road scene",
+      "visual_features": [
+        0.59057,
+        0.60445,
+        0.57512
+      ]
+    },
+    {
+      "id": "SYN-MM-train-061",
+      "label": "townscape",
+      "text": "wall building scene",
+      "visual_features": [
+        0.31201,
+        0.14365,
+        0.50437
+      ]
+    },
+    {
+      "id": "SYN-MM-train-038",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.38066,
+        0.97973,
+        0.40465
+      ]
+    },
+    {
+      "id": "SYN-MM-train-081",
+      "label": "townscape",
+      "text": "wall building scene",
+      "visual_features": [
+        0.0,
+        0.25702,
+        0.888
+      ]
+    },
+    {
+      "id": "SYN-MM-train-063",
+      "label": "townscape",
+      "text": "building wall scene",
+      "visual_features": [
+        0.0,
+        0.59487,
+        1.0
+      ]
+    },
+    {
+      "id": "SYN-MM-train-031",
+      "label": "waterfront",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.04277,
+        0.43576,
+        0.67964
+      ]
+    },
+    {
+      "id": "SYN-MM-train-035",
+      "label": "waterfront",
+      "text": "leaves trail scene",
+      "visual_features": [
+        0.07423,
+        0.735,
+        0.25218
+      ]
+    },
+    {
+      "id": "SYN-MM-train-084",
+      "label": "townscape",
+      "text": "wall traffic scene",
+      "visual_features": [
+        0.58068,
+        0.29828,
+        0.70785
+      ]
+    },
+    {
+      "id": "SYN-MM-train-018",
+      "label": "woodland",
+      "text": "trees leaves scene",
+      "visual_features": [
+        0.67647,
+        0.0,
+        0.50517
+      ]
+    },
+    {
+      "id": "SYN-MM-train-042",
+      "label": "waterfront",
+      "text": "shore wet scene",
+      "visual_features": [
+        0.17529,
+        0.43588,
+        0.53815
+      ]
+    },
+    {
+      "id": "SYN-MM-train-034",
+      "label": "waterfront",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.40687,
+        1.0,
+        0.31794
+      ]
+    },
+    {
+      "id": "SYN-MM-train-047",
+      "label": "waterfront",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.05922,
+        0.65719,
+        0.01818
+      ]
+    },
+    {
+      "id": "SYN-MM-train-012",
+      "label": "woodland",
+      "text": "traffic road scene",
+      "visual_features": [
+        0.87347,
+        0.37939,
+        0.95714
+      ]
+    },
+    {
+      "id": "SYN-MM-train-058",
+      "label": "waterfront",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.64205,
+        0.79488,
+        0.52057
+      ]
+    },
+    {
+      "id": "SYN-MM-train-079",
+      "label": "townscape",
+      "text": "building road scene",
+      "visual_features": [
+        0.15491,
+        0.45967,
+        0.64591
+      ]
+    },
+    {
+      "id": "SYN-MM-train-046",
+      "label": "waterfront",
+      "text": "shade trail scene",
+      "visual_features": [
+        0.89224,
+        1.0,
+        0.61834
+      ]
+    },
+    {
+      "id": "SYN-MM-train-030",
+      "label": "woodland",
+      "text": "waves wet scene",
+      "visual_features": [
+        0.79186,
+        0.11851,
+        0.21124
+      ]
+    },
+    {
+      "id": "SYN-MM-train-054",
+      "label": "waterfront",
+      "text": "shore waves scene",
+      "visual_features": [
+        0.42543,
+        1.0,
+        0.25477
+      ]
+    },
+    {
+      "id": "SYN-MM-train-041",
+      "label": "waterfront",
+      "text": "wet boat scene",
+      "visual_features": [
+        0.0,
+        0.5735,
+        0.46878
+      ]
+    },
+    {
+      "id": "SYN-MM-train-024",
+      "label": "woodland",
+      "text": "boat wet scene",
+      "visual_features": [
+        0.97038,
+        0.41512,
+        0.21914
+      ]
+    },
+    {
+      "id": "SYN-MM-train-028",
+      "label": "woodland",
+      "text": "road traffic scene",
+      "visual_features": [
+        0.59302,
+        0.26687,
+        0.75586
+      ]
+    },
+    {
+      "id": "SYN-MM-train-007",
+      "label": "woodland",
+      "text": "shade trail scene",
+      "visual_features": [
+        0.75233,
+        0.32521,
+        0.1813
+      ]
+    },
+    {
+      "id": "SYN-MM-train-077",
+      "label": "townscape",
+      "text": "wet boat scene",
+      "visual_features": [
+        0.35745,
+        0.60781,
+        0.69016
+      ]
+    },
+    {
+      "id": "SYN-MM-train-053",
+      "label": "waterfront",
+      "text": "waves shore scene",
+      "visual_features": [
+        0.33373,
+        0.2306,
+        0.042
+      ]
+    },
+    {
+      "id": "SYN-MM-train-027",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.73714,
+        0.3305,
+        0.28241
+      ]
+    },
+    {
+      "id": "SYN-MM-train-070",
+      "label": "townscape",
+      "text": "shore waves scene",
+      "visual_features": [
+        0.72132,
+        0.39438,
+        0.789
+      ]
+    },
+    {
+      "id": "SYN-MM-train-002",
+      "label": "woodland",
+      "text": "wet waves scene",
+      "visual_features": [
+        0.36064,
+        0.40564,
+        0.43138
+      ]
+    },
+    {
+      "id": "SYN-MM-train-044",
+      "label": "waterfront",
+      "text": "boat waves scene",
+      "visual_features": [
+        0.19753,
+        1.0,
+        0.11843
+      ]
+    },
+    {
+      "id": "SYN-MM-train-065",
+      "label": "townscape",
+      "text": "traffic building scene",
+      "visual_features": [
+        0.24062,
+        0.06147,
+        0.85683
+      ]
+    },
+    {
+      "id": "SYN-MM-train-009",
+      "label": "woodland",
+      "text": "shade leaves scene",
+      "visual_features": [
+        0.76761,
+        0.42306,
+        0.71972
+      ]
+    },
+    {
+      "id": "SYN-MM-train-048",
+      "label": "waterfront",
+      "text": "boat wet scene",
+      "visual_features": [
+        0.0064,
+        0.20022,
+        0.35752
+      ]
+    },
+    {
+      "id": "SYN-MM-train-055",
+      "label": "waterfront",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.61285,
+        0.52851,
+        0.01625
+      ]
+    },
+    {
+      "id": "SYN-MM-train-069",
+      "label": "townscape",
+      "text": "trees leaves scene",
+      "visual_features": [
+        0.00181,
+        0.31706,
+        0.50388
+      ]
+    },
+    {
+      "id": "SYN-MM-train-045",
+      "label": "waterfront",
+      "text": "traffic road scene",
+      "visual_features": [
+        0.0,
+        0.83378,
+        0.09661
+      ]
+    },
+    {
+      "id": "SYN-MM-train-006",
+      "label": "woodland",
+      "text": "road building scene",
+      "visual_features": [
+        0.45283,
+        0.41592,
+        0.49499
+      ]
+    },
+    {
+      "id": "SYN-MM-train-073",
+      "label": "townscape",
+      "text": "trail trees scene",
+      "visual_features": [
+        0.61131,
+        0.8899,
+        0.65345
+      ]
+    },
+    {
+      "id": "SYN-MM-train-016",
+      "label": "woodland",
+      "text": "trail shade scene",
+      "visual_features": [
+        0.75374,
+        0.45681,
+        0.49145
+      ]
+    },
+    {
+      "id": "SYN-MM-train-039",
+      "label": "waterfront",
+      "text": "trees shade scene",
+      "visual_features": [
+        0.3748,
+        0.79423,
+        0.02235
+      ]
+    },
+    {
+      "id": "SYN-MM-train-087",
+      "label": "townscape",
+      "text": "road building scene",
+      "visual_features": [
+        0.63664,
+        0.38631,
+        0.95275
+      ]
+    },
+    {
+      "id": "SYN-MM-train-032",
+      "label": "waterfront",
+      "text": "leaves trees scene",
+      "visual_features": [
+        0.384,
+        0.81608,
+        0.56362
+      ]
+    },
+    {
+      "id": "SYN-MM-train-076",
+      "label": "townscape",
+      "text": "building traffic scene",
+      "visual_features": [
+        0.32643,
+        0.51919,
+        0.52935
+      ]
+    },
+    {
+      "id": "SYN-MM-train-010",
+      "label": "woodland",
+      "text": "leaves shade scene",
+      "visual_features": [
+        0.58557,
+        0.22125,
+        0.25787
+      ]
+    },
+    {
+      "id": "SYN-MM-train-026",
+      "label": "woodland",
+      "text": "trees trail scene",
+      "visual_features": [
+        0.51164,
+        0.27452,
+        0.61527
+      ]
+    },
+    {
+      "id": "SYN-MM-train-051",
+      "label": "waterfront",
+      "text": "shore boat scene",
+      "visual_features": [
+        0.46452,
+        0.77171,
+        0.07934
+      ]
+    },
+    {
+      "id": "SYN-MM-train-049",
+      "label": "waterfront",
+      "text": "trail leaves scene",
+      "visual_features": [
+        0.44797,
+        0.77913,
+        0.77643
+      ]
+    },
+    {
+      "id": "SYN-MM-train-074",
+      "label": "townscape",
+      "text": "road building scene",
+      "visual_features": [
+        0.33133,
+        0.52951,
+        0.92938
+      ]
+    },
+    {
+      "id": "SYN-MM-train-088",
+      "label": "townscape",
+      "text": "road wall scene",
+      "visual_features": [
+        0.33987,
+        0.50209,
+        0.68017
+      ]
+    },
+    {
+      "id": "SYN-MM-train-004",
+      "label": "woodland",
+      "text": "trees trail scene",
+      "visual_features": [
+        0.67281,
+        0.16993,
+        0.19263
+      ]
+    },
+    {
+      "id": "SYN-MM-train-075",
+      "label": "townscape",
+      "text": "traffic building scene",
+      "visual_features": [
+        0.04934,
+        0.10127,
+        0.27797
+      ]
+    },
+    {
+      "id": "SYN-MM-train-014",
+      "label": "woodland",
+      "text": "shade trail scene",
+      "visual_features": [
+        0.61581,
+        0.0,
+        0.14021
+      ]
+    },
+    {
+      "id": "SYN-MM-train-040",
+      "label": "waterfront",
+      "text": "waves boat scene",
+      "visual_features": [
+        0.03762,
+        0.72767,
+        0.64238
+      ]
+    },
+    {
+      "id": "SYN-MM-train-021",
+      "label": "woodland",
+      "text": "boat shore scene",
+      "visual_features": [
+        1.0,
+        0.3074,
+        0.72777
+      ]
+    },
+    {
+      "id": "SYN-MM-train-015",
+      "label": "woodland",
+      "text": "leaves trees scene",
+      "visual_features": [
+        0.6154,
+        0.23373,
+        0.51064
+      ]
+    }
+  ]
+}

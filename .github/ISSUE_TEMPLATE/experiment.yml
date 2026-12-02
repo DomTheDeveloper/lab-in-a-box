@@ -1,0 +1,25 @@
+name: Research iteration
+description: Propose a bounded, reproducible pod experiment
+title: "[Experiment] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question and baseline
+      description: State one testable question and the current baseline.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Data, evaluation and resource budget
+      description: Specify provenance, hold-out split, metrics, seeds, stopping rule and approved resources. Use no private records.
+    validations:
+      required: true
+  - type: textarea
+    id: artifact
+    attributes:
+      label: Expected artifact and limitations
+      description: Describe the reproducible output and the claim it could support.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+# Keep source and artifact hashes stable across Linux/macOS/Windows checkouts.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary
