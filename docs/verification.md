@@ -54,6 +54,25 @@ six pods. It tests the survey-analysis workflow and differs from the engagement
 pod's missingness example. Synthetic values demonstrate arithmetic and software
 behavior; they cannot establish intervention effectiveness.
 
+## GitHub CI confirmed
+
+The [implementation CI run](https://github.com/DomTheDeveloper/lab-in-a-box/actions/runs/46857675459)
+completed successfully for commit `00e27e020ff4e8bc5b345e79d90ed724699abc92`.
+All five jobs passed:
+
+- Python 3.11 on Linux.
+- Python 3.12 on Linux.
+- Python 3.13 on Linux.
+- Python 3.12 on Windows.
+- Desktop and mobile Chromium integration checks.
+
+Each Python job ran the 52-test suite, repository checks, fresh demo, validation,
+archive creation and JavaScript syntax check. The browser job exercised all six
+pod views, search, meaningful default metrics, study summaries, JSON downloads,
+dialog focus, local demo execution, mobile navigation, missing-data handling and
+responsive overflow at 1440, 768, 390 and 360 pixels. These are actual observed CI
+results, separate from the local environment limitations below.
+
 ## Environment limits and provided checks
 
 This workspace had no working Chromium binary. Installing the Playwright browser
